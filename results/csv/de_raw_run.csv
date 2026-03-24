@@ -1,0 +1,871 @@
+Benchmark,Run,DE
+F1: Bent Cigar,1,7.710695e+08
+F1: Bent Cigar,2,5.965953e+08
+F1: Bent Cigar,3,1.261031e+09
+F1: Bent Cigar,4,1.208682e+09
+F1: Bent Cigar,5,7.420555e+08
+F1: Bent Cigar,6,5.564926e+08
+F1: Bent Cigar,7,5.862129e+08
+F1: Bent Cigar,8,5.166326e+08
+F1: Bent Cigar,9,6.381791e+08
+F1: Bent Cigar,10,8.197063e+08
+F1: Bent Cigar,11,5.815365e+08
+F1: Bent Cigar,12,9.751148e+08
+F1: Bent Cigar,13,8.873918e+08
+F1: Bent Cigar,14,8.001917e+08
+F1: Bent Cigar,15,8.248393e+08
+F1: Bent Cigar,16,5.290069e+08
+F1: Bent Cigar,17,4.742502e+08
+F1: Bent Cigar,18,8.542797e+08
+F1: Bent Cigar,19,9.036956e+08
+F1: Bent Cigar,20,1.188633e+09
+F1: Bent Cigar,21,3.425210e+08
+F1: Bent Cigar,22,1.427806e+09
+F1: Bent Cigar,23,4.369593e+08
+F1: Bent Cigar,24,4.349945e+08
+F1: Bent Cigar,25,3.387519e+08
+F1: Bent Cigar,26,1.144481e+09
+F1: Bent Cigar,27,1.376022e+09
+F1: Bent Cigar,28,6.725577e+08
+F1: Bent Cigar,29,1.146556e+09
+F1: Bent Cigar,30,5.916751e+08
+F2: Sum Diff Powers,1,1.260724e+04
+F2: Sum Diff Powers,2,2.063233e+04
+F2: Sum Diff Powers,3,1.236145e+04
+F2: Sum Diff Powers,4,2.197564e+04
+F2: Sum Diff Powers,5,1.587451e+04
+F2: Sum Diff Powers,6,8.046590e+03
+F2: Sum Diff Powers,7,1.895929e+04
+F2: Sum Diff Powers,8,5.767791e+03
+F2: Sum Diff Powers,9,1.043821e+04
+F2: Sum Diff Powers,10,1.632335e+04
+F2: Sum Diff Powers,11,9.782410e+03
+F2: Sum Diff Powers,12,7.788046e+03
+F2: Sum Diff Powers,13,1.241828e+04
+F2: Sum Diff Powers,14,2.141814e+04
+F2: Sum Diff Powers,15,1.558695e+04
+F2: Sum Diff Powers,16,1.013676e+04
+F2: Sum Diff Powers,17,3.270396e+04
+F2: Sum Diff Powers,18,7.815761e+03
+F2: Sum Diff Powers,19,1.281874e+04
+F2: Sum Diff Powers,20,1.261387e+04
+F2: Sum Diff Powers,21,1.458716e+04
+F2: Sum Diff Powers,22,1.735275e+04
+F2: Sum Diff Powers,23,2.000946e+04
+F2: Sum Diff Powers,24,1.480572e+04
+F2: Sum Diff Powers,25,1.405430e+04
+F2: Sum Diff Powers,26,1.198436e+04
+F2: Sum Diff Powers,27,1.322916e+04
+F2: Sum Diff Powers,28,2.325705e+04
+F2: Sum Diff Powers,29,1.945430e+04
+F2: Sum Diff Powers,30,8.430759e+03
+F3: Zakharov,1,6.131568e+02
+F3: Zakharov,2,4.875723e+02
+F3: Zakharov,3,4.997613e+02
+F3: Zakharov,4,4.883173e+02
+F3: Zakharov,5,3.664720e+02
+F3: Zakharov,6,5.132307e+02
+F3: Zakharov,7,3.978002e+02
+F3: Zakharov,8,4.233537e+02
+F3: Zakharov,9,3.881069e+02
+F3: Zakharov,10,4.759971e+02
+F3: Zakharov,11,4.343900e+02
+F3: Zakharov,12,4.247088e+02
+F3: Zakharov,13,4.816695e+02
+F3: Zakharov,14,4.914202e+02
+F3: Zakharov,15,3.726848e+02
+F3: Zakharov,16,4.551459e+02
+F3: Zakharov,17,4.756363e+02
+F3: Zakharov,18,4.440195e+02
+F3: Zakharov,19,4.223703e+02
+F3: Zakharov,20,5.485691e+02
+F3: Zakharov,21,3.942690e+02
+F3: Zakharov,22,5.086702e+02
+F3: Zakharov,23,5.417430e+02
+F3: Zakharov,24,4.444468e+02
+F3: Zakharov,25,4.907497e+02
+F3: Zakharov,26,4.651385e+02
+F3: Zakharov,27,4.037531e+02
+F3: Zakharov,28,4.772365e+02
+F3: Zakharov,29,4.141007e+02
+F3: Zakharov,30,4.971981e+02
+F4: Rosenbrock,1,9.850752e+02
+F4: Rosenbrock,2,1.035324e+03
+F4: Rosenbrock,3,1.645998e+03
+F4: Rosenbrock,4,9.524221e+02
+F4: Rosenbrock,5,9.347560e+02
+F4: Rosenbrock,6,1.577845e+03
+F4: Rosenbrock,7,1.288736e+03
+F4: Rosenbrock,8,1.326942e+03
+F4: Rosenbrock,9,1.032825e+03
+F4: Rosenbrock,10,1.564073e+03
+F4: Rosenbrock,11,1.251851e+03
+F4: Rosenbrock,12,1.227195e+03
+F4: Rosenbrock,13,1.091280e+03
+F4: Rosenbrock,14,2.471434e+03
+F4: Rosenbrock,15,1.014994e+03
+F4: Rosenbrock,16,1.437513e+03
+F4: Rosenbrock,17,1.490625e+03
+F4: Rosenbrock,18,1.565552e+03
+F4: Rosenbrock,19,2.039658e+03
+F4: Rosenbrock,20,1.679996e+03
+F4: Rosenbrock,21,1.224020e+03
+F4: Rosenbrock,22,1.541465e+03
+F4: Rosenbrock,23,1.153266e+03
+F4: Rosenbrock,24,1.694862e+03
+F4: Rosenbrock,25,1.425251e+03
+F4: Rosenbrock,26,1.308458e+03
+F4: Rosenbrock,27,1.186530e+03
+F4: Rosenbrock,28,1.380932e+03
+F4: Rosenbrock,29,1.316660e+03
+F4: Rosenbrock,30,1.152563e+03
+F5: Rastrigin,1,5.000207e+02
+F5: Rastrigin,2,5.000176e+02
+F5: Rastrigin,3,5.000315e+02
+F5: Rastrigin,4,5.000278e+02
+F5: Rastrigin,5,5.000344e+02
+F5: Rastrigin,6,5.000273e+02
+F5: Rastrigin,7,5.000235e+02
+F5: Rastrigin,8,5.000287e+02
+F5: Rastrigin,9,5.000243e+02
+F5: Rastrigin,10,5.000366e+02
+F5: Rastrigin,11,5.000248e+02
+F5: Rastrigin,12,5.000390e+02
+F5: Rastrigin,13,5.000155e+02
+F5: Rastrigin,14,5.000096e+02
+F5: Rastrigin,15,5.000301e+02
+F5: Rastrigin,16,5.000236e+02
+F5: Rastrigin,17,5.000273e+02
+F5: Rastrigin,18,5.000230e+02
+F5: Rastrigin,19,5.000210e+02
+F5: Rastrigin,20,5.000311e+02
+F5: Rastrigin,21,5.000334e+02
+F5: Rastrigin,22,5.000212e+02
+F5: Rastrigin,23,5.000146e+02
+F5: Rastrigin,24,5.000356e+02
+F5: Rastrigin,25,5.000193e+02
+F5: Rastrigin,26,5.000210e+02
+F5: Rastrigin,27,5.000169e+02
+F5: Rastrigin,28,5.000193e+02
+F5: Rastrigin,29,5.000177e+02
+F5: Rastrigin,30,5.000269e+02
+F6: Schaffer F6,1,1.806804e+04
+F6: Schaffer F6,2,9.648738e+03
+F6: Schaffer F6,3,1.625590e+04
+F6: Schaffer F6,4,2.152016e+04
+F6: Schaffer F6,5,1.568740e+04
+F6: Schaffer F6,6,4.107454e+04
+F6: Schaffer F6,7,2.491243e+04
+F6: Schaffer F6,8,1.614704e+04
+F6: Schaffer F6,9,2.362517e+04
+F6: Schaffer F6,10,3.532612e+04
+F6: Schaffer F6,11,2.290559e+04
+F6: Schaffer F6,12,1.212355e+04
+F6: Schaffer F6,13,1.635964e+04
+F6: Schaffer F6,14,1.126082e+04
+F6: Schaffer F6,15,2.199452e+04
+F6: Schaffer F6,16,2.025263e+04
+F6: Schaffer F6,17,2.005500e+04
+F6: Schaffer F6,18,2.232029e+04
+F6: Schaffer F6,19,1.981386e+04
+F6: Schaffer F6,20,1.716617e+04
+F6: Schaffer F6,21,1.980760e+04
+F6: Schaffer F6,22,2.206523e+04
+F6: Schaffer F6,23,2.863291e+04
+F6: Schaffer F6,24,2.577590e+04
+F6: Schaffer F6,25,3.441640e+04
+F6: Schaffer F6,26,3.241849e+04
+F6: Schaffer F6,27,3.086374e+04
+F6: Schaffer F6,28,1.424667e+04
+F6: Schaffer F6,29,3.116848e+04
+F6: Schaffer F6,30,2.697278e+04
+F7: Lunacek Bi-Rastrigin,1,1.182193e+03
+F7: Lunacek Bi-Rastrigin,2,1.200774e+03
+F7: Lunacek Bi-Rastrigin,3,1.257351e+03
+F7: Lunacek Bi-Rastrigin,4,1.155982e+03
+F7: Lunacek Bi-Rastrigin,5,1.166804e+03
+F7: Lunacek Bi-Rastrigin,6,1.199793e+03
+F7: Lunacek Bi-Rastrigin,7,1.202834e+03
+F7: Lunacek Bi-Rastrigin,8,1.253893e+03
+F7: Lunacek Bi-Rastrigin,9,1.234382e+03
+F7: Lunacek Bi-Rastrigin,10,1.098928e+03
+F7: Lunacek Bi-Rastrigin,11,1.205978e+03
+F7: Lunacek Bi-Rastrigin,12,1.115660e+03
+F7: Lunacek Bi-Rastrigin,13,1.268528e+03
+F7: Lunacek Bi-Rastrigin,14,1.191975e+03
+F7: Lunacek Bi-Rastrigin,15,1.188431e+03
+F7: Lunacek Bi-Rastrigin,16,1.231012e+03
+F7: Lunacek Bi-Rastrigin,17,1.185567e+03
+F7: Lunacek Bi-Rastrigin,18,1.227077e+03
+F7: Lunacek Bi-Rastrigin,19,1.198479e+03
+F7: Lunacek Bi-Rastrigin,20,1.235094e+03
+F7: Lunacek Bi-Rastrigin,21,1.235851e+03
+F7: Lunacek Bi-Rastrigin,22,1.268487e+03
+F7: Lunacek Bi-Rastrigin,23,1.252534e+03
+F7: Lunacek Bi-Rastrigin,24,1.237322e+03
+F7: Lunacek Bi-Rastrigin,25,1.228746e+03
+F7: Lunacek Bi-Rastrigin,26,1.193445e+03
+F7: Lunacek Bi-Rastrigin,27,1.203444e+03
+F7: Lunacek Bi-Rastrigin,28,1.199550e+03
+F7: Lunacek Bi-Rastrigin,29,1.223802e+03
+F7: Lunacek Bi-Rastrigin,30,1.158056e+03
+F8: Non-Cont Rastrigin,1,8.029583e+02
+F8: Non-Cont Rastrigin,2,8.066776e+02
+F8: Non-Cont Rastrigin,3,8.042911e+02
+F8: Non-Cont Rastrigin,4,8.038917e+02
+F8: Non-Cont Rastrigin,5,8.044815e+02
+F8: Non-Cont Rastrigin,6,8.028034e+02
+F8: Non-Cont Rastrigin,7,8.033578e+02
+F8: Non-Cont Rastrigin,8,8.028512e+02
+F8: Non-Cont Rastrigin,9,8.029949e+02
+F8: Non-Cont Rastrigin,10,8.044307e+02
+F8: Non-Cont Rastrigin,11,8.045673e+02
+F8: Non-Cont Rastrigin,12,8.036151e+02
+F8: Non-Cont Rastrigin,13,8.036271e+02
+F8: Non-Cont Rastrigin,14,8.039428e+02
+F8: Non-Cont Rastrigin,15,8.049169e+02
+F8: Non-Cont Rastrigin,16,8.047630e+02
+F8: Non-Cont Rastrigin,17,8.027293e+02
+F8: Non-Cont Rastrigin,18,8.025172e+02
+F8: Non-Cont Rastrigin,19,8.049216e+02
+F8: Non-Cont Rastrigin,20,8.037823e+02
+F8: Non-Cont Rastrigin,21,8.050980e+02
+F8: Non-Cont Rastrigin,22,8.024926e+02
+F8: Non-Cont Rastrigin,23,8.034190e+02
+F8: Non-Cont Rastrigin,24,8.038470e+02
+F8: Non-Cont Rastrigin,25,8.026585e+02
+F8: Non-Cont Rastrigin,26,8.046342e+02
+F8: Non-Cont Rastrigin,27,8.021096e+02
+F8: Non-Cont Rastrigin,28,8.035903e+02
+F8: Non-Cont Rastrigin,29,8.029207e+02
+F8: Non-Cont Rastrigin,30,8.026597e+02
+F9: Levy,1,4.036955e+03
+F9: Levy,2,2.697439e+03
+F9: Levy,3,1.545586e+03
+F9: Levy,4,2.437955e+03
+F9: Levy,5,1.902706e+03
+F9: Levy,6,2.618341e+03
+F9: Levy,7,1.396435e+03
+F9: Levy,8,1.728408e+03
+F9: Levy,9,2.913363e+03
+F9: Levy,10,3.893873e+03
+F9: Levy,11,1.922727e+03
+F9: Levy,12,2.798787e+03
+F9: Levy,13,3.301698e+03
+F9: Levy,14,2.804644e+03
+F9: Levy,15,-8.950160e+02
+F9: Levy,16,3.594872e+03
+F9: Levy,17,3.614950e+03
+F9: Levy,18,3.717687e+03
+F9: Levy,19,4.280454e+03
+F9: Levy,20,1.022637e+03
+F9: Levy,21,2.264368e+03
+F9: Levy,22,-1.699904e+03
+F9: Levy,23,3.405168e+03
+F9: Levy,24,3.093889e+03
+F9: Levy,25,2.705935e+03
+F9: Levy,26,3.155783e+03
+F9: Levy,27,4.291632e+03
+F9: Levy,28,2.958777e+03
+F9: Levy,29,3.465139e+03
+F9: Levy,30,4.825098e+03
+F10: Schwefel,1,4.989003e+04
+F10: Schwefel,2,8.343169e+04
+F10: Schwefel,3,3.910140e+04
+F10: Schwefel,4,4.293555e+04
+F10: Schwefel,5,5.848360e+04
+F10: Schwefel,6,3.316460e+04
+F10: Schwefel,7,5.340230e+04
+F10: Schwefel,8,4.630681e+04
+F10: Schwefel,9,3.256756e+04
+F10: Schwefel,10,4.180071e+04
+F10: Schwefel,11,8.579213e+04
+F10: Schwefel,12,5.706732e+04
+F10: Schwefel,13,4.947069e+04
+F10: Schwefel,14,2.203932e+04
+F10: Schwefel,15,4.220320e+04
+F10: Schwefel,16,7.473457e+04
+F10: Schwefel,17,4.898692e+04
+F10: Schwefel,18,7.088644e+04
+F10: Schwefel,19,4.106418e+04
+F10: Schwefel,20,5.141812e+04
+F10: Schwefel,21,4.262916e+04
+F10: Schwefel,22,4.341204e+04
+F10: Schwefel,23,8.293367e+04
+F10: Schwefel,24,5.305238e+04
+F10: Schwefel,25,7.553840e+04
+F10: Schwefel,26,2.898490e+04
+F10: Schwefel,27,3.575441e+04
+F10: Schwefel,28,9.479777e+04
+F10: Schwefel,29,4.649541e+04
+F10: Schwefel,30,9.275978e+04
+F11: HGBat,1,5.200550e+07
+F11: HGBat,2,8.371625e+07
+F11: HGBat,3,4.276103e+07
+F11: HGBat,4,9.972424e+07
+F11: HGBat,5,6.781917e+07
+F11: HGBat,6,3.723016e+07
+F11: HGBat,7,6.556094e+07
+F11: HGBat,8,4.703651e+07
+F11: HGBat,9,1.219706e+08
+F11: HGBat,10,3.299907e+07
+F11: HGBat,11,8.347068e+07
+F11: HGBat,12,8.867285e+07
+F11: HGBat,13,6.694523e+07
+F11: HGBat,14,8.163354e+07
+F11: HGBat,15,5.532430e+07
+F11: HGBat,16,3.637965e+07
+F11: HGBat,17,5.842715e+07
+F11: HGBat,18,1.272457e+08
+F11: HGBat,19,5.841395e+07
+F11: HGBat,20,7.257515e+07
+F11: HGBat,21,2.082409e+07
+F11: HGBat,22,3.386219e+07
+F11: HGBat,23,5.978276e+07
+F11: HGBat,24,6.829559e+07
+F11: HGBat,25,7.680770e+07
+F11: HGBat,26,5.647059e+07
+F11: HGBat,27,3.559648e+07
+F11: HGBat,28,7.559286e+07
+F11: HGBat,29,7.367768e+07
+F11: HGBat,30,5.658468e+07
+F12: Katsuura,1,3.037965e+06
+F12: Katsuura,2,3.404698e+06
+F12: Katsuura,3,7.677423e+06
+F12: Katsuura,4,1.282300e+06
+F12: Katsuura,5,6.689486e+05
+F12: Katsuura,6,6.288898e+05
+F12: Katsuura,7,2.755794e+06
+F12: Katsuura,8,1.729811e+06
+F12: Katsuura,9,4.616126e+06
+F12: Katsuura,10,1.450042e+07
+F12: Katsuura,11,1.024766e+07
+F12: Katsuura,12,2.185896e+06
+F12: Katsuura,13,1.901871e+07
+F12: Katsuura,14,3.318558e+06
+F12: Katsuura,15,5.434091e+06
+F12: Katsuura,16,4.808037e+06
+F12: Katsuura,17,4.964682e+06
+F12: Katsuura,18,6.044314e+06
+F12: Katsuura,19,9.376815e+06
+F12: Katsuura,20,1.213043e+07
+F12: Katsuura,21,1.682719e+06
+F12: Katsuura,22,6.385851e+06
+F12: Katsuura,23,7.243291e+06
+F12: Katsuura,24,9.776860e+05
+F12: Katsuura,25,2.140597e+06
+F12: Katsuura,26,3.135324e+06
+F12: Katsuura,27,5.849880e+05
+F12: Katsuura,28,7.081333e+06
+F12: Katsuura,29,2.321357e+06
+F12: Katsuura,30,1.008479e+07
+F13: HappyCat,1,3.594730e+04
+F13: HappyCat,2,4.426549e+04
+F13: HappyCat,3,2.077910e+04
+F13: HappyCat,4,6.053376e+04
+F13: HappyCat,5,3.640604e+04
+F13: HappyCat,6,3.079002e+04
+F13: HappyCat,7,2.423400e+04
+F13: HappyCat,8,4.110779e+04
+F13: HappyCat,9,4.596728e+04
+F13: HappyCat,10,2.698891e+04
+F13: HappyCat,11,1.995130e+04
+F13: HappyCat,12,2.601404e+04
+F13: HappyCat,13,4.599954e+04
+F13: HappyCat,14,3.319866e+04
+F13: HappyCat,15,2.612158e+04
+F13: HappyCat,16,6.192636e+04
+F13: HappyCat,17,5.163086e+04
+F13: HappyCat,18,2.250023e+04
+F13: HappyCat,19,3.964950e+04
+F13: HappyCat,20,3.140241e+04
+F13: HappyCat,21,5.277507e+04
+F13: HappyCat,22,2.859178e+04
+F13: HappyCat,23,6.648714e+04
+F13: HappyCat,24,2.124778e+04
+F13: HappyCat,25,4.829937e+04
+F13: HappyCat,26,1.595328e+04
+F13: HappyCat,27,2.856868e+04
+F13: HappyCat,28,3.116610e+04
+F13: HappyCat,29,3.747872e+04
+F13: HappyCat,30,9.624714e+04
+F14: Exp Griewank-Rosen,1,2.841912e+06
+F14: Exp Griewank-Rosen,2,1.036438e+06
+F14: Exp Griewank-Rosen,3,6.095635e+06
+F14: Exp Griewank-Rosen,4,1.634075e+06
+F14: Exp Griewank-Rosen,5,2.412181e+06
+F14: Exp Griewank-Rosen,6,1.377136e+06
+F14: Exp Griewank-Rosen,7,9.256357e+05
+F14: Exp Griewank-Rosen,8,1.022970e+06
+F14: Exp Griewank-Rosen,9,7.208953e+05
+F14: Exp Griewank-Rosen,10,1.477455e+06
+F14: Exp Griewank-Rosen,11,3.128260e+06
+F14: Exp Griewank-Rosen,12,1.140798e+06
+F14: Exp Griewank-Rosen,13,6.441822e+06
+F14: Exp Griewank-Rosen,14,2.186679e+06
+F14: Exp Griewank-Rosen,15,1.034987e+07
+F14: Exp Griewank-Rosen,16,1.557650e+06
+F14: Exp Griewank-Rosen,17,2.734412e+06
+F14: Exp Griewank-Rosen,18,1.371529e+06
+F14: Exp Griewank-Rosen,19,4.759173e+06
+F14: Exp Griewank-Rosen,20,6.987393e+06
+F14: Exp Griewank-Rosen,21,3.498152e+06
+F14: Exp Griewank-Rosen,22,3.033164e+05
+F14: Exp Griewank-Rosen,23,1.636103e+06
+F14: Exp Griewank-Rosen,24,6.955794e+05
+F14: Exp Griewank-Rosen,25,4.217642e+06
+F14: Exp Griewank-Rosen,26,4.998135e+06
+F14: Exp Griewank-Rosen,27,2.412229e+06
+F14: Exp Griewank-Rosen,28,1.634905e+06
+F14: Exp Griewank-Rosen,29,1.048018e+06
+F14: Exp Griewank-Rosen,30,1.673610e+06
+F15: Schaffer Expanded,1,2.963654e+03
+F15: Schaffer Expanded,2,2.726921e+03
+F15: Schaffer Expanded,3,3.796907e+03
+F15: Schaffer Expanded,4,3.340064e+03
+F15: Schaffer Expanded,5,1.869388e+03
+F15: Schaffer Expanded,6,3.192622e+03
+F15: Schaffer Expanded,7,4.678772e+03
+F15: Schaffer Expanded,8,3.849124e+03
+F15: Schaffer Expanded,9,3.681336e+03
+F15: Schaffer Expanded,10,2.848560e+03
+F15: Schaffer Expanded,11,6.422563e+03
+F15: Schaffer Expanded,12,2.664374e+03
+F15: Schaffer Expanded,13,4.003998e+03
+F15: Schaffer Expanded,14,3.183240e+03
+F15: Schaffer Expanded,15,2.335152e+03
+F15: Schaffer Expanded,16,3.521641e+03
+F15: Schaffer Expanded,17,3.154858e+03
+F15: Schaffer Expanded,18,3.891019e+03
+F15: Schaffer Expanded,19,2.999039e+03
+F15: Schaffer Expanded,20,3.083155e+03
+F15: Schaffer Expanded,21,1.416856e+03
+F15: Schaffer Expanded,22,4.371591e+03
+F15: Schaffer Expanded,23,4.183516e+03
+F15: Schaffer Expanded,24,4.740266e+03
+F15: Schaffer Expanded,25,1.906720e+03
+F15: Schaffer Expanded,26,3.286572e+03
+F15: Schaffer Expanded,27,2.786158e+03
+F15: Schaffer Expanded,28,3.754076e+03
+F15: Schaffer Expanded,29,5.532865e+03
+F15: Schaffer Expanded,30,2.198984e+03
+F16: Hybrid 1,1,4.589642e+04
+F16: Hybrid 1,2,3.162195e+04
+F16: Hybrid 1,3,1.187972e+04
+F16: Hybrid 1,4,2.932814e+04
+F16: Hybrid 1,5,3.680820e+04
+F16: Hybrid 1,6,1.970194e+04
+F16: Hybrid 1,7,2.390480e+04
+F16: Hybrid 1,8,8.494547e+04
+F16: Hybrid 1,9,1.180162e+05
+F16: Hybrid 1,10,1.985378e+04
+F16: Hybrid 1,11,4.431888e+04
+F16: Hybrid 1,12,9.911892e+04
+F16: Hybrid 1,13,3.357334e+04
+F16: Hybrid 1,14,7.236107e+03
+F16: Hybrid 1,15,2.928867e+04
+F16: Hybrid 1,16,3.728935e+04
+F16: Hybrid 1,17,5.766951e+04
+F16: Hybrid 1,18,1.382998e+04
+F16: Hybrid 1,19,2.880375e+04
+F16: Hybrid 1,20,3.010519e+04
+F16: Hybrid 1,21,5.143859e+04
+F16: Hybrid 1,22,5.509485e+04
+F16: Hybrid 1,23,4.609345e+04
+F16: Hybrid 1,24,2.994841e+04
+F16: Hybrid 1,25,2.474740e+04
+F16: Hybrid 1,26,2.036343e+04
+F16: Hybrid 1,27,1.737803e+04
+F16: Hybrid 1,28,3.913295e+04
+F16: Hybrid 1,29,2.676444e+04
+F16: Hybrid 1,30,3.848389e+04
+F17: Hybrid 2,1,5.633093e+04
+F17: Hybrid 2,2,3.248062e+04
+F17: Hybrid 2,3,1.989722e+04
+F17: Hybrid 2,4,5.102060e+04
+F17: Hybrid 2,5,5.865251e+04
+F17: Hybrid 2,6,3.916134e+04
+F17: Hybrid 2,7,3.554997e+04
+F17: Hybrid 2,8,3.795178e+04
+F17: Hybrid 2,9,3.694036e+04
+F17: Hybrid 2,10,5.073301e+04
+F17: Hybrid 2,11,3.632559e+04
+F17: Hybrid 2,12,4.015300e+04
+F17: Hybrid 2,13,3.137435e+04
+F17: Hybrid 2,14,6.194606e+04
+F17: Hybrid 2,15,2.671246e+04
+F17: Hybrid 2,16,1.746513e+04
+F17: Hybrid 2,17,3.437181e+04
+F17: Hybrid 2,18,3.493091e+04
+F17: Hybrid 2,19,7.079159e+04
+F17: Hybrid 2,20,2.792613e+04
+F17: Hybrid 2,21,3.485389e+04
+F17: Hybrid 2,22,4.414797e+04
+F17: Hybrid 2,23,3.404068e+04
+F17: Hybrid 2,24,1.714674e+04
+F17: Hybrid 2,25,5.556422e+04
+F17: Hybrid 2,26,3.619162e+04
+F17: Hybrid 2,27,3.502504e+04
+F17: Hybrid 2,28,3.455905e+04
+F17: Hybrid 2,29,5.628551e+04
+F17: Hybrid 2,30,2.892930e+04
+F18: Hybrid 3,1,2.530262e+05
+F18: Hybrid 3,2,9.652828e+04
+F18: Hybrid 3,3,1.032360e+05
+F18: Hybrid 3,4,1.013776e+05
+F18: Hybrid 3,5,6.120396e+04
+F18: Hybrid 3,6,1.406216e+05
+F18: Hybrid 3,7,1.744049e+05
+F18: Hybrid 3,8,1.276294e+05
+F18: Hybrid 3,9,5.538160e+04
+F18: Hybrid 3,10,3.089465e+05
+F18: Hybrid 3,11,5.136006e+04
+F18: Hybrid 3,12,1.985868e+05
+F18: Hybrid 3,13,1.017456e+05
+F18: Hybrid 3,14,4.897593e+04
+F18: Hybrid 3,15,6.788735e+04
+F18: Hybrid 3,16,8.085151e+04
+F18: Hybrid 3,17,4.867109e+04
+F18: Hybrid 3,18,3.363247e+05
+F18: Hybrid 3,19,1.007205e+05
+F18: Hybrid 3,20,1.338028e+05
+F18: Hybrid 3,21,1.230581e+05
+F18: Hybrid 3,22,8.071490e+04
+F18: Hybrid 3,23,9.190364e+04
+F18: Hybrid 3,24,2.465233e+04
+F18: Hybrid 3,25,5.107622e+04
+F18: Hybrid 3,26,5.673422e+04
+F18: Hybrid 3,27,1.648546e+05
+F18: Hybrid 3,28,1.917645e+05
+F18: Hybrid 3,29,7.571042e+04
+F18: Hybrid 3,30,3.763641e+04
+F19: Hybrid 4,1,2.724500e+03
+F19: Hybrid 4,2,3.566746e+03
+F19: Hybrid 4,3,1.865952e+03
+F19: Hybrid 4,4,3.101700e+03
+F19: Hybrid 4,5,3.359768e+03
+F19: Hybrid 4,6,2.674417e+03
+F19: Hybrid 4,7,3.325612e+03
+F19: Hybrid 4,8,3.747051e+03
+F19: Hybrid 4,9,1.699150e+03
+F19: Hybrid 4,10,2.875915e+03
+F19: Hybrid 4,11,2.413849e+03
+F19: Hybrid 4,12,3.462009e+03
+F19: Hybrid 4,13,1.966580e+03
+F19: Hybrid 4,14,2.888310e+03
+F19: Hybrid 4,15,3.333624e+03
+F19: Hybrid 4,16,3.211198e+03
+F19: Hybrid 4,17,3.355660e+03
+F19: Hybrid 4,18,3.181079e+03
+F19: Hybrid 4,19,2.324907e+03
+F19: Hybrid 4,20,3.143371e+03
+F19: Hybrid 4,21,3.223469e+03
+F19: Hybrid 4,22,3.380808e+03
+F19: Hybrid 4,23,2.396578e+03
+F19: Hybrid 4,24,3.476748e+03
+F19: Hybrid 4,25,3.296697e+03
+F19: Hybrid 4,26,2.083921e+03
+F19: Hybrid 4,27,2.971215e+03
+F19: Hybrid 4,28,2.715208e+03
+F19: Hybrid 4,29,3.888831e+03
+F19: Hybrid 4,30,3.376265e+03
+F20: Hybrid 5,1,6.575627e+03
+F20: Hybrid 5,2,2.855840e+03
+F20: Hybrid 5,3,3.357493e+03
+F20: Hybrid 5,4,3.355328e+03
+F20: Hybrid 5,5,3.168338e+03
+F20: Hybrid 5,6,2.793613e+03
+F20: Hybrid 5,7,3.256408e+03
+F20: Hybrid 5,8,3.326167e+03
+F20: Hybrid 5,9,3.333587e+03
+F20: Hybrid 5,10,3.042623e+03
+F20: Hybrid 5,11,2.698181e+03
+F20: Hybrid 5,12,3.598279e+03
+F20: Hybrid 5,13,2.635976e+03
+F20: Hybrid 5,14,5.087467e+03
+F20: Hybrid 5,15,2.922836e+03
+F20: Hybrid 5,16,3.251166e+03
+F20: Hybrid 5,17,3.496799e+03
+F20: Hybrid 5,18,3.043650e+03
+F20: Hybrid 5,19,2.828572e+03
+F20: Hybrid 5,20,2.748168e+03
+F20: Hybrid 5,21,3.214584e+03
+F20: Hybrid 5,22,3.132957e+03
+F20: Hybrid 5,23,2.787509e+03
+F20: Hybrid 5,24,2.843434e+03
+F20: Hybrid 5,25,3.195811e+03
+F20: Hybrid 5,26,3.782299e+03
+F20: Hybrid 5,27,2.864726e+03
+F20: Hybrid 5,28,3.233881e+03
+F20: Hybrid 5,29,3.190783e+03
+F20: Hybrid 5,30,2.841206e+03
+F21: Hybrid 6,1,2.337902e+03
+F21: Hybrid 6,2,2.329053e+03
+F21: Hybrid 6,3,2.312857e+03
+F21: Hybrid 6,4,2.338181e+03
+F21: Hybrid 6,5,2.306468e+03
+F21: Hybrid 6,6,2.336027e+03
+F21: Hybrid 6,7,2.314432e+03
+F21: Hybrid 6,8,2.297344e+03
+F21: Hybrid 6,9,2.338556e+03
+F21: Hybrid 6,10,2.343563e+03
+F21: Hybrid 6,11,2.327212e+03
+F21: Hybrid 6,12,2.330043e+03
+F21: Hybrid 6,13,2.316521e+03
+F21: Hybrid 6,14,2.313281e+03
+F21: Hybrid 6,15,2.299277e+03
+F21: Hybrid 6,16,2.321690e+03
+F21: Hybrid 6,17,2.337514e+03
+F21: Hybrid 6,18,2.344776e+03
+F21: Hybrid 6,19,2.280625e+03
+F21: Hybrid 6,20,2.305410e+03
+F21: Hybrid 6,21,2.332507e+03
+F21: Hybrid 6,22,2.350648e+03
+F21: Hybrid 6,23,2.304482e+03
+F21: Hybrid 6,24,2.311814e+03
+F21: Hybrid 6,25,2.309425e+03
+F21: Hybrid 6,26,2.334673e+03
+F21: Hybrid 6,27,2.348687e+03
+F21: Hybrid 6,28,2.337249e+03
+F21: Hybrid 6,29,2.281010e+03
+F21: Hybrid 6,30,2.289855e+03
+F22: Composition 1,1,1.056056e+04
+F22: Composition 1,2,7.481863e+03
+F22: Composition 1,3,6.429875e+03
+F22: Composition 1,4,5.369342e+03
+F22: Composition 1,5,7.667626e+03
+F22: Composition 1,6,5.473236e+03
+F22: Composition 1,7,7.245657e+03
+F22: Composition 1,8,8.347116e+03
+F22: Composition 1,9,9.992544e+03
+F22: Composition 1,10,9.818786e+03
+F22: Composition 1,11,9.196130e+03
+F22: Composition 1,12,5.114580e+03
+F22: Composition 1,13,7.192643e+03
+F22: Composition 1,14,8.781687e+03
+F22: Composition 1,15,7.887128e+03
+F22: Composition 1,16,5.595853e+03
+F22: Composition 1,17,1.469357e+04
+F22: Composition 1,18,5.458798e+03
+F22: Composition 1,19,7.697828e+03
+F22: Composition 1,20,7.212239e+03
+F22: Composition 1,21,6.579507e+03
+F22: Composition 1,22,7.973736e+03
+F22: Composition 1,23,1.343786e+04
+F22: Composition 1,24,7.518828e+03
+F22: Composition 1,25,5.378927e+03
+F22: Composition 1,26,4.409121e+03
+F22: Composition 1,27,7.804290e+03
+F22: Composition 1,28,1.455469e+04
+F22: Composition 1,29,1.448971e+04
+F22: Composition 1,30,8.658449e+03
+F23: Composition 2,1,4.501429e+03
+F23: Composition 2,2,4.284753e+03
+F23: Composition 2,3,4.854440e+03
+F23: Composition 2,4,7.998228e+03
+F23: Composition 2,5,5.251962e+03
+F23: Composition 2,6,5.046188e+03
+F23: Composition 2,7,5.326000e+03
+F23: Composition 2,8,4.319933e+03
+F23: Composition 2,9,4.935176e+03
+F23: Composition 2,10,4.223825e+03
+F23: Composition 2,11,5.595883e+03
+F23: Composition 2,12,4.114925e+03
+F23: Composition 2,13,4.411682e+03
+F23: Composition 2,14,4.333551e+03
+F23: Composition 2,15,9.280969e+03
+F23: Composition 2,16,5.150200e+03
+F23: Composition 2,17,5.554386e+03
+F23: Composition 2,18,4.315905e+03
+F23: Composition 2,19,4.724974e+03
+F23: Composition 2,20,4.772560e+03
+F23: Composition 2,21,9.552088e+03
+F23: Composition 2,22,5.008500e+03
+F23: Composition 2,23,4.329918e+03
+F23: Composition 2,24,4.821716e+03
+F23: Composition 2,25,4.226412e+03
+F23: Composition 2,26,5.950760e+03
+F23: Composition 2,27,4.266250e+03
+F23: Composition 2,28,5.501611e+03
+F23: Composition 2,29,4.330136e+03
+F23: Composition 2,30,4.393093e+03
+F24: Composition 3,1,2.854173e+03
+F24: Composition 3,2,2.885466e+03
+F24: Composition 3,3,2.844658e+03
+F24: Composition 3,4,2.893433e+03
+F24: Composition 3,5,2.895318e+03
+F24: Composition 3,6,2.845901e+03
+F24: Composition 3,7,2.889537e+03
+F24: Composition 3,8,2.864569e+03
+F24: Composition 3,9,2.881216e+03
+F24: Composition 3,10,2.881859e+03
+F24: Composition 3,11,2.860552e+03
+F24: Composition 3,12,2.878437e+03
+F24: Composition 3,13,2.935179e+03
+F24: Composition 3,14,2.859173e+03
+F24: Composition 3,15,2.859715e+03
+F24: Composition 3,16,2.840007e+03
+F24: Composition 3,17,2.863269e+03
+F24: Composition 3,18,2.886932e+03
+F24: Composition 3,19,2.907360e+03
+F24: Composition 3,20,2.885076e+03
+F24: Composition 3,21,2.877952e+03
+F24: Composition 3,22,2.872936e+03
+F24: Composition 3,23,2.868145e+03
+F24: Composition 3,24,2.862078e+03
+F24: Composition 3,25,2.868052e+03
+F24: Composition 3,26,2.888450e+03
+F24: Composition 3,27,2.901435e+03
+F24: Composition 3,28,2.868240e+03
+F24: Composition 3,29,2.903707e+03
+F24: Composition 3,30,2.876470e+03
+F25: Composition 4,1,3.359673e+03
+F25: Composition 4,2,3.398485e+03
+F25: Composition 4,3,3.335003e+03
+F25: Composition 4,4,3.383649e+03
+F25: Composition 4,5,3.351125e+03
+F25: Composition 4,6,3.375234e+03
+F25: Composition 4,7,3.429330e+03
+F25: Composition 4,8,3.436891e+03
+F25: Composition 4,9,3.333664e+03
+F25: Composition 4,10,3.356989e+03
+F25: Composition 4,11,3.338153e+03
+F25: Composition 4,12,3.335676e+03
+F25: Composition 4,13,3.346640e+03
+F25: Composition 4,14,3.348832e+03
+F25: Composition 4,15,3.333250e+03
+F25: Composition 4,16,3.343588e+03
+F25: Composition 4,17,3.375653e+03
+F25: Composition 4,18,3.340128e+03
+F25: Composition 4,19,3.335317e+03
+F25: Composition 4,20,3.386389e+03
+F25: Composition 4,21,3.339021e+03
+F25: Composition 4,22,3.374459e+03
+F25: Composition 4,23,3.400386e+03
+F25: Composition 4,24,3.384387e+03
+F25: Composition 4,25,3.328980e+03
+F25: Composition 4,26,3.373208e+03
+F25: Composition 4,27,3.332701e+03
+F25: Composition 4,28,3.340001e+03
+F25: Composition 4,29,3.382098e+03
+F25: Composition 4,30,3.337975e+03
+F26: Composition 5,1,3.122487e+03
+F26: Composition 5,2,3.132127e+03
+F26: Composition 5,3,3.126578e+03
+F26: Composition 5,4,3.121883e+03
+F26: Composition 5,5,3.131700e+03
+F26: Composition 5,6,3.120804e+03
+F26: Composition 5,7,3.151476e+03
+F26: Composition 5,8,3.143102e+03
+F26: Composition 5,9,3.120545e+03
+F26: Composition 5,10,3.147261e+03
+F26: Composition 5,11,3.163271e+03
+F26: Composition 5,12,3.114134e+03
+F26: Composition 5,13,3.142590e+03
+F26: Composition 5,14,3.141563e+03
+F26: Composition 5,15,3.115338e+03
+F26: Composition 5,16,3.118123e+03
+F26: Composition 5,17,3.145700e+03
+F26: Composition 5,18,3.155917e+03
+F26: Composition 5,19,3.140487e+03
+F26: Composition 5,20,3.149943e+03
+F26: Composition 5,21,3.131185e+03
+F26: Composition 5,22,3.119526e+03
+F26: Composition 5,23,3.138332e+03
+F26: Composition 5,24,3.120213e+03
+F26: Composition 5,25,3.132304e+03
+F26: Composition 5,26,3.110705e+03
+F26: Composition 5,27,3.122470e+03
+F26: Composition 5,28,3.125029e+03
+F26: Composition 5,29,3.152513e+03
+F26: Composition 5,30,3.127470e+03
+F27: Composition 6,1,2.968641e+03
+F27: Composition 6,2,3.139630e+03
+F27: Composition 6,3,3.263759e+03
+F27: Composition 6,4,2.954842e+03
+F27: Composition 6,5,3.200105e+03
+F27: Composition 6,6,3.220194e+03
+F27: Composition 6,7,3.222126e+03
+F27: Composition 6,8,3.204782e+03
+F27: Composition 6,9,3.194434e+03
+F27: Composition 6,10,3.172124e+03
+F27: Composition 6,11,3.206955e+03
+F27: Composition 6,12,3.108379e+03
+F27: Composition 6,13,3.168694e+03
+F27: Composition 6,14,3.178038e+03
+F27: Composition 6,15,3.268866e+03
+F27: Composition 6,16,3.181794e+03
+F27: Composition 6,17,3.219156e+03
+F27: Composition 6,18,2.979229e+03
+F27: Composition 6,19,3.182915e+03
+F27: Composition 6,20,3.202260e+03
+F27: Composition 6,21,3.141194e+03
+F27: Composition 6,22,3.176220e+03
+F27: Composition 6,23,3.186933e+03
+F27: Composition 6,24,3.003234e+03
+F27: Composition 6,25,3.197570e+03
+F27: Composition 6,26,3.210381e+03
+F27: Composition 6,27,3.176933e+03
+F27: Composition 6,28,3.181668e+03
+F27: Composition 6,29,3.474562e+03
+F27: Composition 6,30,3.188214e+03
+F28: Composition 7,1,2.721575e+06
+F28: Composition 7,2,3.160562e+06
+F28: Composition 7,3,5.977040e+06
+F28: Composition 7,4,4.841107e+05
+F28: Composition 7,5,1.428087e+06
+F28: Composition 7,6,2.379988e+06
+F28: Composition 7,7,4.381826e+06
+F28: Composition 7,8,1.156597e+05
+F28: Composition 7,9,8.193349e+05
+F28: Composition 7,10,2.752865e+07
+F28: Composition 7,11,2.156167e+06
+F28: Composition 7,12,3.099687e+05
+F28: Composition 7,13,2.530397e+05
+F28: Composition 7,14,2.427064e+05
+F28: Composition 7,15,5.765001e+07
+F28: Composition 7,16,6.559621e+05
+F28: Composition 7,17,8.230710e+05
+F28: Composition 7,18,7.450035e+05
+F28: Composition 7,19,5.162773e+06
+F28: Composition 7,20,5.820937e+07
+F28: Composition 7,21,8.570939e+06
+F28: Composition 7,22,2.047322e+07
+F28: Composition 7,23,1.548501e+07
+F28: Composition 7,24,1.056824e+07
+F28: Composition 7,25,2.682541e+06
+F28: Composition 7,26,1.214409e+06
+F28: Composition 7,27,8.095545e+06
+F28: Composition 7,28,3.985846e+05
+F28: Composition 7,29,1.040537e+08
+F28: Composition 7,30,2.309176e+06
+F29: Composition 8,1,1.943643e+07
+F29: Composition 8,2,1.975455e+07
+F29: Composition 8,3,3.724737e+07
+F29: Composition 8,4,2.938383e+06
+F29: Composition 8,5,1.088764e+07
+F29: Composition 8,6,1.094567e+06
+F29: Composition 8,7,7.423284e+06
+F29: Composition 8,8,3.839867e+07
+F29: Composition 8,9,4.051504e+06
+F29: Composition 8,10,3.864536e+06
+F29: Composition 8,11,3.502987e+06
+F29: Composition 8,12,1.268535e+07
+F29: Composition 8,13,2.134906e+07
+F29: Composition 8,14,8.785271e+06
+F29: Composition 8,15,9.518280e+06
+F29: Composition 8,16,1.449070e+07
+F29: Composition 8,17,1.087050e+07
+F29: Composition 8,18,9.359507e+06
+F29: Composition 8,19,1.405817e+07
+F29: Composition 8,20,5.815470e+06
+F29: Composition 8,21,3.565126e+06
+F29: Composition 8,22,1.011935e+06
+F29: Composition 8,23,6.905220e+06
+F29: Composition 8,24,3.959315e+06
+F29: Composition 8,25,8.016759e+06
+F29: Composition 8,26,6.476682e+06
+F29: Composition 8,27,1.088645e+07
+F29: Composition 8,28,8.805209e+06
+F29: Composition 8,29,5.379348e+06
+F29: Composition 8,30,1.025821e+07
