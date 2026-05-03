@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+CEC17_F20_Hybrid10,CAOpp_NoElite,2.159042e+03,1.591727e+02,2.033898e+03,2.683353e+03,2.089791e+03

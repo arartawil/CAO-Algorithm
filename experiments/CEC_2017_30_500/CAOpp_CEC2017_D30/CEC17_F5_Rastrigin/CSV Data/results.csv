@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+CEC17_F5_Rastrigin,CAOpp_Full,6.045388e+02,2.678147e+01,5.587097e+02,6.643362e+02,6.034038e+02

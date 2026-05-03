@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+F4 Shifted and Rotated Non-Continuous Rastrigin,CAOpp,9.228417e+02,2.876184e+01,8.570000e+02,9.810000e+02,9.155000e+02

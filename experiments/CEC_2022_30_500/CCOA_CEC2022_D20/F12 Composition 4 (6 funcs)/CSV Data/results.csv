@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+F12 Composition 4 (6 funcs),CCOA,3.128048e+03,9.932496e-01,3.126007e+03,3.129701e+03,3.128199e+03

@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+CEC17_F3_Zakharov,CAOpp_NoAutophagy,8.337330e+04,2.177391e+04,3.631300e+04,1.351941e+05,8.732300e+04

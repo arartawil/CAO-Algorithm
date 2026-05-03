@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+F1 Shifted and Rotated Zakharov,SOA,3.013043e+02,3.308374e-01,3.006340e+02,3.020437e+02,3.012806e+02

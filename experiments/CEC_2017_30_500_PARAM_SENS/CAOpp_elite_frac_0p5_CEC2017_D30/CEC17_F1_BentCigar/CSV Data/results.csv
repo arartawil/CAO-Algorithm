@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+CEC17_F1_BentCigar,CAOpp_elite_frac_0p5,7.082369e+03,3.461568e+03,9.040718e+02,1.411209e+04,7.719283e+03

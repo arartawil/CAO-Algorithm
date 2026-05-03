@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+CEC17_F1_BentCigar,CAOpp_obl_interval_20,5.999311e+03,3.823197e+03,5.169255e+02,1.303923e+04,6.220223e+03

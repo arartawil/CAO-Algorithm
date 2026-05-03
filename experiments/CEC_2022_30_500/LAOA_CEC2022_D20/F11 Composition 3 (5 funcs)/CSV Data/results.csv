@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+F11 Composition 3 (5 funcs),LAOA,1.870903e+04,2.368121e+03,1.146852e+04,2.117180e+04,1.954431e+04

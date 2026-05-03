@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+F8 Hybrid 3 (5 funcs),CAOpp,2.229474e+03,3.448879e+00,2.223944e+03,2.237637e+03,2.230352e+03

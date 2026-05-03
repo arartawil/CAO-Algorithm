@@ -1,0 +1,16 @@
+Problem,Method,Competitor,p_value,Result
+Welded_Beam,Penalty,GA,3.750436e-01,=
+Welded_Beam,Penalty,DE,2.871949e-11,-
+Welded_Beam,Penalty,WOA,2.984576e-06,-
+Welded_Beam,Penalty,GWO,7.385504e-08,-
+Welded_Beam,Penalty,HHO,8.941461e-01,=
+Welded_Beam,Penalty,EO,3.385305e-07,-
+Welded_Beam,Penalty,SCA,8.130053e-01,=
+Welded_Beam,Penalty,PSO,2.953694e-08,-
+Welded_Beam,Penalty,TSA,1.394973e-10,-
+Welded_Beam,Penalty,RUN,1.836840e-04,-
+Welded_Beam,Penalty,jSO,2.871949e-11,-
+Welded_Beam,Penalty,LSHADE,2.871949e-11,-
+Welded_Beam,Penalty,LAOA,3.710526e-02,+
+Welded_Beam,Penalty,FGO,2.675492e-07,-
+Welded_Beam,Penalty,OOA,5.961289e-03,-

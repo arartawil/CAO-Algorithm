@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+CEC17_F21_Composition1,CAOpp_sigma_max_0p5,2.942574e+03,1.584791e+03,2.462263e+03,8.871196e+03,2.517942e+03

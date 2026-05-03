@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+CEC17_F24_Composition4,LSHADE,2.689364e+03,1.329241e-01,2.689339e+03,2.690080e+03,2.689339e+03

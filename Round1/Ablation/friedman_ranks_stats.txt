@@ -1,0 +1,5 @@
+Friedman test on CAO ablation
+chi2     = 67.46305418719203
+p-value  = 1.3531986583347374e-12
+#funcs   = 29
+#variants= 7

@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+F1 Shifted and Rotated Zakharov,LAOA,3.040635e+02,7.971156e-01,3.031179e+02,3.058359e+02,3.039122e+02

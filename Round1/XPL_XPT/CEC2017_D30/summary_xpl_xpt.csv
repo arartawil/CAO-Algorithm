@@ -1,0 +1,10 @@
+Function,Category,Mean_XPL_%,Mean_XPT_%,XPL_at_iter0_%,XPL_at_iter_end_%
+CEC17_F1_BentCigar,Unimodal,1.23,98.77,100.00,0.00
+CEC17_F3_Zakharov,Unimodal,5.23,94.77,100.00,0.00
+CEC17_F4_Rosenbrock,Multimodal,1.47,98.53,100.00,0.00
+CEC17_F10_Schwefel,Multimodal,1.23,98.77,100.00,0.00
+CEC17_F15_Hybrid5,Hybrid,1.50,98.50,100.00,0.00
+CEC17_F18_Hybrid8,Hybrid,1.40,98.60,100.00,0.00
+CEC17_F21_Composition1,Composition,1.64,98.36,100.00,0.00
+CEC17_F25_Composition5,Composition,1.47,98.53,100.00,0.00
+CEC17_F29_Composition9,Composition,1.34,98.66,100.00,0.00

@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+CEC17_F3_Zakharov,CAOpp_worst_frac_0p5,2.610316e+04,1.131151e+04,1.110750e+04,5.496610e+04,2.385155e+04

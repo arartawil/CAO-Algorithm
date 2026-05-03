@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+CEC17_F6_ExpandedScaffer,CAOpp_NoElite,6.127050e+02,4.036106e-01,6.117005e+02,6.134743e+02,6.127105e+02

@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+Welded_Beam,CAOpp,1.965245e+00,1.315022e+00,3.173501e-02,8.196112e+00,1.886935e+00

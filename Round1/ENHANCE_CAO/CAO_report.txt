@@ -1,0 +1,77 @@
+
+==============================================================
+  ENHANCEMENT ADVISOR  —  CAO
+==============================================================
+
+  PERFORMANCE PROFILE
+  --------------------------------------------------------
+    Exploitation           100.0/100  [####################]  Strong
+    Exploration            100.0/100  [####################]  Strong
+    Local Optima Escape     71.0/100  [##############------]  Strong
+    Convergence Speed      100.0/100  [###################-]  Strong
+    Stability               63.8/100  [############--------]  OK
+    Stagnation Resist.      19.6/100  [###-----------------]  Poor
+    Scalability (d=100)    100.0/100  [####################]  Strong
+    Multimodal              82.0/100  [################----]  Strong
+    Valley Navigation       76.8/100  [###############-----]  Strong
+  --------------------------------------------------------
+    OVERALL                 80.5/100  [################----]  Strong
+
+  DIAGNOSTIC TEST RESULTS
+  --------------------------------------------------------
+    Test                                   Mean          Std
+    Unimodal (F1 Sphere)             8.8503e-04   3.2020e-04
+    Valley (F5 Rosenbrock)           2.0999e+02   2.3378e+02
+    Multimodal (F9 Rastrigin)        8.5169e+01   1.5351e+01
+    Multimodal (F10 Ackley)          9.0544e+00   9.0550e+00
+    Multimodal (F11 Griewank)        3.0199e-02   1.9774e-02
+    High-Dim (F1 Sphere, d=100)      2.8436e-01   6.1498e-02
+
+  STRENGTHS
+  --------------------------------------------------------
+    + Exploitation: 100/100
+    + Exploration: 100/100
+    + Local Optima Escape: 71/100
+    + Convergence Speed: 100/100
+    + Scalability (d=100): 100/100
+    + Multimodal: 82/100
+    + Valley Navigation: 77/100
+
+  WEAKNESSES
+  --------------------------------------------------------
+    - Early stagnation — stops improving too soon (20/100)
+
+  PHASE ANALYSIS (Unimodal F1)
+  --------------------------------------------------------
+    Iter 1–50         100.0% improvement  >>> Exploring
+    Iter 50–100         0.0% improvement  > Slowing
+    Iter 100–150        0.0% improvement  > Stagnating
+    Iter 150–200        0.0% improvement  > Stagnated
+
+  RECOMMENDED ENHANCEMENTS (ranked by impact)
+  ========================================================
+
+  [1] Stagnation Escape (Population Restart)
+      Impact: ****  |  Fixes: stagnation
+      If no improvement for K iterations, reinitialize the worst portion
+of the population randomly. Keeps the best solutions while injecting
+fresh diversity.
+
+      Code:
+        # Track stagnation counter:
+        if best_fit_new >= best_fit_old:
+            stag_count += 1
+        else:
+            stag_count = 0
+        
+        # Restart worst 30% if stagnated for 15 iterations:
+        if stag_count >= 15:
+            n_restart = int(0.3 * pop_size)
+            worst_idx = np.argsort(fitness)[-n_restart:]
+            X[worst_idx] = np.random.uniform(self.lb, self.ub, (n_restart, dim))
+            for i in worst_idx:
+                fitness[i] = self._eval(X[i])
+            stag_count = 0
+      --------------------------------------------------
+
+==============================================================

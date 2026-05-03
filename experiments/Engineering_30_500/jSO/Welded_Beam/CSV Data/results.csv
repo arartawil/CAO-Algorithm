@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+Welded_Beam,jSO,1.861644e+00,5.733167e-17,1.861644e+00,1.861644e+00,1.861644e+00

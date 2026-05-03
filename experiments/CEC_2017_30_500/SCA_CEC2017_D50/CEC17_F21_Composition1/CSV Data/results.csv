@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+CEC17_F21_Composition1,SCA,4.916629e+04,4.849459e+03,3.921968e+04,5.901457e+04,4.920706e+04

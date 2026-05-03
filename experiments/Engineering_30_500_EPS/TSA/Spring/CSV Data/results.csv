@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+Spring,TSA,3.518366e-03,9.682702e-04,2.500000e-03,5.260907e-03,3.246996e-03

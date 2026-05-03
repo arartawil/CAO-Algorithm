@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+CEC17_F22_Composition2,TSA,2.361473e+03,3.576233e+00,2.357356e+03,2.369072e+03,2.363956e+03

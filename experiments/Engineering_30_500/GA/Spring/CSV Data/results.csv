@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+Spring,GA,1.514465e-02,1.984676e-03,1.275899e-02,1.812977e-02,1.447214e-02

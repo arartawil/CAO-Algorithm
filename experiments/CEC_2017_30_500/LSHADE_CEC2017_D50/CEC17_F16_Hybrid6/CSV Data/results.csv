@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+CEC17_F16_Hybrid6,LSHADE,2.047350e+03,3.723481e+02,1.620151e+03,2.801586e+03,2.022724e+03

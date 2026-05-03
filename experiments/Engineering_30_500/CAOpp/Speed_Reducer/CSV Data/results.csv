@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+Speed_Reducer,CAOpp,3.943892e+02,6.995085e+03,-2.102396e+04,3.032880e+03,2.699116e+03

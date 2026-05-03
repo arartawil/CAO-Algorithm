@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+CEC17_F30_Composition10,DE,2.898473e+06,5.600457e-01,2.898473e+06,2.898475e+06,2.898473e+06

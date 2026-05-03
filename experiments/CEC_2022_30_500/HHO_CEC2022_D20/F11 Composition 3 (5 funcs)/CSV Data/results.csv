@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+F11 Composition 3 (5 funcs),HHO,4.975476e+03,1.339129e+03,4.031086e+03,1.108548e+04,4.554525e+03

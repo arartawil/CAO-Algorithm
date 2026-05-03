@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+CEC17_F19_Hybrid9,TSA,1.990955e+03,5.375452e+01,1.950220e+03,2.214140e+03,1.968343e+03

@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+CEC17_F13_Hybrid3,CAOpp_NoChaotic,1.192816e+05,9.840434e+04,5.529786e+04,6.035102e+05,9.243785e+04

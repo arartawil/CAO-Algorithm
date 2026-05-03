@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+CEC17_F4_Rosenbrock,CAOpp_sigma_max_0p9,2.385004e+03,3.150488e+03,4.253375e+02,9.883998e+03,5.903688e+02

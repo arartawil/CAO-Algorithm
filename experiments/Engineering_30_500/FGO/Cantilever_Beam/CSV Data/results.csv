@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+Cantilever_Beam,FGO,1.340134e+00,1.113836e-04,1.339981e+00,1.340468e+00,1.340115e+00

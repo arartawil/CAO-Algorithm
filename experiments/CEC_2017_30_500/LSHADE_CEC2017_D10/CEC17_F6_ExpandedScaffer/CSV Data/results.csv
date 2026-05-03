@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+CEC17_F6_ExpandedScaffer,LSHADE,6.001731e+02,1.722178e-01,6.000871e+02,6.010725e+02,6.001447e+02

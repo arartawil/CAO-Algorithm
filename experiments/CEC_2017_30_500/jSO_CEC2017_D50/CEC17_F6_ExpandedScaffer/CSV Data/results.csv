@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+CEC17_F6_ExpandedScaffer,jSO,6.170034e+02,3.997555e+00,6.106774e+02,6.218984e+02,6.184658e+02

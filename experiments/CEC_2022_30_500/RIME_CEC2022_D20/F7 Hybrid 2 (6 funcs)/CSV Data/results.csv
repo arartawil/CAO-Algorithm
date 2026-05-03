@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+F7 Hybrid 2 (6 funcs),RIME,2.128009e+03,1.631759e+02,2.030208e+03,2.747893e+03,2.050982e+03

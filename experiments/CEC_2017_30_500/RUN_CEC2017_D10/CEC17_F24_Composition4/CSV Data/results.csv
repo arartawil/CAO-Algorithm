@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+CEC17_F24_Composition4,RUN,2.962211e+03,1.801373e+02,2.784093e+03,3.638045e+03,2.909995e+03

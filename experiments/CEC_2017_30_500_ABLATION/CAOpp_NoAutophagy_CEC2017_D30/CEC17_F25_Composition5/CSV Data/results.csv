@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+CEC17_F25_Composition5,CAOpp_NoAutophagy,4.784850e+03,1.115287e+03,4.309486e+03,8.923470e+03,4.394780e+03

@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+CEC17_F26_Composition6,CAOpp_NoElite,2.876684e+03,2.020424e+01,2.867647e+03,2.921864e+03,2.867648e+03

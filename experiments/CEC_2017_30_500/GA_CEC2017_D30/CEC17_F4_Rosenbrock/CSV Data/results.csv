@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+CEC17_F4_Rosenbrock,GA,1.034927e+05,7.867315e+04,2.426078e+04,3.949145e+05,8.051810e+04

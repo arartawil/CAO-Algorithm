@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+CEC17_F12_Hybrid2,WOA,4.384649e+06,4.655389e+06,1.786197e+04,1.590004e+07,2.473994e+06

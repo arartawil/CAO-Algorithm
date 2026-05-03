@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+Speed_Reducer,LSHADE,2.994471e+03,3.423214e-13,2.994471e+03,2.994471e+03,2.994471e+03

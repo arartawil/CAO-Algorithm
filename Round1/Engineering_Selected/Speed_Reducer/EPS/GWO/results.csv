@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+Speed_Reducer,GWO,2.804191e+03,1.493136e+02,2.603909e+03,3.040765e+03,2.824700e+03

@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+F8 Hybrid 3 (5 funcs),TSA,2.256085e+03,7.306400e+00,2.244666e+03,2.269907e+03,2.255593e+03

@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+Speed_Reducer,HHO,2.889235e+03,4.829637e+02,2.397064e+03,4.322736e+03,2.725001e+03

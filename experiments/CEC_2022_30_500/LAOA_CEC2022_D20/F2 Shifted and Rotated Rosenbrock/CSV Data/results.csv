@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+F2 Shifted and Rotated Rosenbrock,LAOA,1.339662e+04,4.481147e+03,4.605464e+03,2.716351e+04,1.277691e+04

@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+CEC17_F20_Hybrid10,PSO,2.072053e+03,7.399970e+01,2.022173e+03,2.229872e+03,2.044490e+03

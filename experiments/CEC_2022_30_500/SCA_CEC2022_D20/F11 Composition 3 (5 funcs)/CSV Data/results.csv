@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+F11 Composition 3 (5 funcs),SCA,6.816321e+03,7.227682e+02,5.254443e+03,8.234650e+03,6.802774e+03

@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+Cantilever_Beam,GA,1.341594e+00,9.918371e-04,1.340089e+00,1.343595e+00,1.341448e+00

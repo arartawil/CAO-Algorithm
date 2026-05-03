@@ -1,0 +1,16 @@
+Problem,Method,Competitor,p_value,Result
+Welded_Beam,EPS,GA,1.000000e+00,=
+Welded_Beam,EPS,DE,3.955387e-05,-
+Welded_Beam,EPS,WOA,5.642147e-01,=
+Welded_Beam,EPS,GWO,4.435907e-02,-
+Welded_Beam,EPS,HHO,3.291774e-01,=
+Welded_Beam,EPS,EO,2.921260e-04,-
+Welded_Beam,EPS,SCA,6.151960e-01,=
+Welded_Beam,EPS,PSO,3.585117e-03,-
+Welded_Beam,EPS,TSA,3.877821e-04,-
+Welded_Beam,EPS,RUN,5.649587e-02,=
+Welded_Beam,EPS,jSO,3.261086e-05,-
+Welded_Beam,EPS,LSHADE,3.056600e-05,-
+Welded_Beam,EPS,LAOA,3.076690e-01,=
+Welded_Beam,EPS,FGO,2.760325e-02,-
+Welded_Beam,EPS,OOA,5.542678e-01,=

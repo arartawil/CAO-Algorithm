@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+CEC17_F1_BentCigar,CAOpp_NoAutophagy,2.034261e+04,4.909233e+03,1.120526e+04,3.099333e+04,1.912722e+04

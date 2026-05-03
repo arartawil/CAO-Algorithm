@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+CEC17_F9_Levy,SCA,1.927070e+04,3.616297e+03,1.198885e+04,2.677428e+04,1.850637e+04

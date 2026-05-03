@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+CEC17_F25_Composition5,TSA,2.094836e+08,6.421653e+07,6.493895e+07,3.270140e+08,2.023905e+08

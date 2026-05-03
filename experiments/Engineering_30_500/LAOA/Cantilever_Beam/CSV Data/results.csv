@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+Cantilever_Beam,LAOA,1.347024e+00,3.179777e-03,1.341681e+00,1.355408e+00,1.346380e+00

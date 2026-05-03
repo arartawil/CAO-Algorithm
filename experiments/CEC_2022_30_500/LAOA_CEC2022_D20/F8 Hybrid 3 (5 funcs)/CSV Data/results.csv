@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+F8 Hybrid 3 (5 funcs),LAOA,2.590861e+03,2.036631e+02,2.275291e+03,2.966723e+03,2.581368e+03

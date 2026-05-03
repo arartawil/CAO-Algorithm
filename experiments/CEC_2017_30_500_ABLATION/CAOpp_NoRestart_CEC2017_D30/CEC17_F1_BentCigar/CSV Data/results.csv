@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+CEC17_F1_BentCigar,CAOpp_NoRestart,5.724928e+03,3.925653e+03,5.245081e+02,1.384795e+04,4.839292e+03

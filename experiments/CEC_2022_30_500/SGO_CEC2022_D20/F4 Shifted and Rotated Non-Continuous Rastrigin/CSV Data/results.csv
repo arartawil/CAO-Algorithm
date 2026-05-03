@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+F4 Shifted and Rotated Non-Continuous Rastrigin,SGO,8.649874e+02,1.798861e+01,8.270001e+02,9.032500e+02,8.653409e+02

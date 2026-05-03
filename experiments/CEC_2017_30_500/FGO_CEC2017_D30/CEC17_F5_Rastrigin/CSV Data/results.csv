@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+CEC17_F5_Rastrigin,FGO,6.388843e+02,3.039070e+01,5.806399e+02,6.891545e+02,6.388036e+02

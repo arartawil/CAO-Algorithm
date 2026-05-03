@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+CEC17_F7_LunacekBiRastrigin,GA,1.011989e+03,4.082608e+01,9.363696e+02,1.096640e+03,1.011603e+03

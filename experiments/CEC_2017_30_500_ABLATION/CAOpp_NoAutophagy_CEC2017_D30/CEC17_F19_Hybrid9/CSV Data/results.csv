@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+CEC17_F19_Hybrid9,CAOpp_NoAutophagy,2.667900e+03,7.553756e+02,1.954356e+03,5.376105e+03,2.596168e+03

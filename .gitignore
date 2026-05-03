@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual envs
+.venv/
+venv/
+
+# Raw 30-run CSVs (too large for git — kept locally only)
+**/raw_runs.csv
+
+# Local IDE
+.vscode/
+.idea/
+
+# Stray plots / reports we don't want pushed
+*.png
+*.jpg
+*.jpeg
+*.xlsx

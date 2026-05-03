@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+CEC17_F28_Composition8,SCA,2.863748e+06,3.098061e+06,2.070518e+05,1.677490e+07,2.293575e+06

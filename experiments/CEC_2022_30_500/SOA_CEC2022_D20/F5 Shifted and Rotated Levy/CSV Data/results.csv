@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+F5 Shifted and Rotated Levy,SOA,9.002012e+02,9.090668e-02,9.000262e+02,9.003657e+02,9.002136e+02

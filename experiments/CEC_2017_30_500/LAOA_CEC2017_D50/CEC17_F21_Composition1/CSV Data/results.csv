@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+CEC17_F21_Composition1,LAOA,1.038436e+05,9.121773e+03,8.916119e+04,1.193768e+05,1.023765e+05

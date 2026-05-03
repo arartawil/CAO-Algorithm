@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+CEC17_F4_Rosenbrock,SCA,1.493209e+10,3.410693e+09,9.834454e+09,2.509336e+10,1.421027e+10

@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+CEC17_F21_Composition1,CAOpp_obl_interval_40,2.711650e+03,1.144098e+03,2.438946e+03,8.870829e+03,2.500249e+03

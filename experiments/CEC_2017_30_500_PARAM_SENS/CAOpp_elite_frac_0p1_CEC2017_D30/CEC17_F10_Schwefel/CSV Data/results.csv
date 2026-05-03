@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+CEC17_F10_Schwefel,CAOpp_elite_frac_0p1,1.258134e+03,2.536020e+02,1.003350e+03,1.819091e+03,1.211847e+03

@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+CEC17_F3_Zakharov,TSA,1.876193e+05,1.648041e+04,1.581781e+05,2.229654e+05,1.855493e+05

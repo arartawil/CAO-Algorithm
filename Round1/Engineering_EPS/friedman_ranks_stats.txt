@@ -1,0 +1,5 @@
+Friedman test
+chi2     = 20.39705882352939
+p-value  = 0.15722428238316138
+#funcs   = 6 (only those complete across all algos)
+#algos   = 16

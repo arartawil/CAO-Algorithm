@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+F7 Hybrid 2 (6 funcs),LAOA,5.960328e+03,2.059084e+03,2.944950e+03,1.080278e+04,5.175598e+03

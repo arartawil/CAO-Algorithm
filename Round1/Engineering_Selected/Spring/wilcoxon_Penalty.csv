@@ -1,0 +1,16 @@
+Problem,Method,Competitor,p_value,Result
+Spring,Penalty,GA,5.818810e-07,+
+Spring,Penalty,DE,2.871949e-11,-
+Spring,Penalty,WOA,1.471044e-02,+
+Spring,Penalty,GWO,6.897610e-01,=
+Spring,Penalty,HHO,1.315516e-01,=
+Spring,Penalty,EO,5.642147e-01,=
+Spring,Penalty,SCA,3.665757e-04,+
+Spring,Penalty,PSO,7.604148e-02,=
+Spring,Penalty,TSA,7.227198e-01,=
+Spring,Penalty,RUN,5.649587e-02,=
+Spring,Penalty,jSO,2.290225e-08,-
+Spring,Penalty,LSHADE,8.016964e-08,-
+Spring,Penalty,LAOA,3.877821e-04,+
+Spring,Penalty,FGO,9.175733e-01,=
+Spring,Penalty,OOA,6.681064e-01,=

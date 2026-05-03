@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+CEC17_F29_Composition9,CAOpp_lam_7p5,1.346570e+04,1.006247e+03,1.245829e+04,1.473965e+04,1.311437e+04

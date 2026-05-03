@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+F9 Composition 1 (5 funcs),OOA,2.402265e+03,8.602120e+00,2.400084e+03,2.444364e+03,2.400124e+03

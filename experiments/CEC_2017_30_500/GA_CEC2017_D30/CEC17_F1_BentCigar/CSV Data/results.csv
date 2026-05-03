@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+CEC17_F1_BentCigar,GA,5.835665e+07,1.755469e+07,1.844286e+07,9.994105e+07,5.981266e+07

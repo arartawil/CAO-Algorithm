@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+Three_Bar_Truss,LSHADE,2.638958e+02,8.620731e-14,2.638958e+02,2.638958e+02,2.638958e+02

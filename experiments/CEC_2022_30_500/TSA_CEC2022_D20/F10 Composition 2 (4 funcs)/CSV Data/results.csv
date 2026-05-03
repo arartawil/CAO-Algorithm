@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+F10 Composition 2 (4 funcs),TSA,2.706333e+03,1.826820e-01,2.706119e+03,2.706581e+03,2.706259e+03

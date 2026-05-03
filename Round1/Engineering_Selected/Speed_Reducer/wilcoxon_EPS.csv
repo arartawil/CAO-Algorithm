@@ -1,0 +1,16 @@
+Problem,Method,Competitor,p_value,Result
+Speed_Reducer,EPS,GA,5.316743e-10,+
+Speed_Reducer,EPS,DE,5.316743e-10,+
+Speed_Reducer,EPS,WOA,5.316743e-10,+
+Speed_Reducer,EPS,GWO,5.316743e-10,+
+Speed_Reducer,EPS,HHO,4.838863e-10,+
+Speed_Reducer,EPS,EO,5.316743e-10,+
+Speed_Reducer,EPS,SCA,5.316743e-10,+
+Speed_Reducer,EPS,PSO,5.316743e-10,+
+Speed_Reducer,EPS,TSA,5.316743e-10,+
+Speed_Reducer,EPS,RUN,5.316743e-10,+
+Speed_Reducer,EPS,jSO,5.316743e-10,+
+Speed_Reducer,EPS,LSHADE,5.316743e-10,+
+Speed_Reducer,EPS,LAOA,5.316743e-10,+
+Speed_Reducer,EPS,FGO,5.316743e-10,+
+Speed_Reducer,EPS,OOA,5.316743e-10,+

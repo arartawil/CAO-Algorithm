@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+CEC17_F18_Hybrid8,LAOA,9.968626e+03,3.752754e+02,8.553380e+03,1.039747e+04,9.869429e+03

@@ -1,0 +1,16 @@
+Problem,Method,Competitor,p_value,Result
+Spring,EPS,GA,2.871949e-11,+
+Spring,EPS,DE,2.871949e-11,+
+Spring,EPS,WOA,2.871949e-11,+
+Spring,EPS,GWO,2.871949e-11,+
+Spring,EPS,HHO,2.871949e-11,+
+Spring,EPS,EO,2.871949e-11,+
+Spring,EPS,SCA,2.871949e-11,+
+Spring,EPS,PSO,2.871949e-11,+
+Spring,EPS,TSA,2.871949e-11,+
+Spring,EPS,RUN,2.871949e-11,+
+Spring,EPS,jSO,2.871949e-11,+
+Spring,EPS,LSHADE,2.871949e-11,+
+Spring,EPS,LAOA,2.871949e-11,+
+Spring,EPS,FGO,2.871949e-11,+
+Spring,EPS,OOA,2.871949e-11,+

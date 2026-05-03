@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+Spring,CAOpp,1.334023e-02,2.006771e-03,1.267260e-02,2.374987e-02,1.272764e-02

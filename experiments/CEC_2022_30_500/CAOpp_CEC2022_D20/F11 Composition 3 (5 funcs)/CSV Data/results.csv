@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+F11 Composition 3 (5 funcs),CAOpp,3.963426e+03,2.971544e+02,3.286859e+03,4.651330e+03,4.011170e+03

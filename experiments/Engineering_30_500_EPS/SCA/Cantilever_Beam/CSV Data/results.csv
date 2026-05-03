@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+Cantilever_Beam,SCA,1.386824e+00,8.701073e-02,9.443567e-01,1.454307e+00,1.394312e+00

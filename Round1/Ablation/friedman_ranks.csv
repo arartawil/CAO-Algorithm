@@ -1,0 +1,8 @@
+Variant,Mean_Rank,Final_Rank
+CAO,2.7931,1.0000
+CAO-NoChaotic,3.1034,2.0000
+CAO-NoRestart,3.1724,3.0000
+CAO-NoOBL,3.6552,4.0000
+CAO-NoAutophagy,4.1034,5.0000
+CAO-NoElite,4.4138,6.0000
+CAO-NoLevy,6.7586,7.0000

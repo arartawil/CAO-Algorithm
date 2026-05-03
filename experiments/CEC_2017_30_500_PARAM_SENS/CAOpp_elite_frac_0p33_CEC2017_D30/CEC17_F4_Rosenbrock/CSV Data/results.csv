@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+CEC17_F4_Rosenbrock,CAOpp_elite_frac_0p33,2.398013e+03,3.498433e+03,4.233109e+02,1.120588e+04,4.990451e+02

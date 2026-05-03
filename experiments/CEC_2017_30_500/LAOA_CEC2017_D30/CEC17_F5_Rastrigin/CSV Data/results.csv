@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+CEC17_F5_Rastrigin,LAOA,5.518287e+04,2.788666e+03,4.622476e+04,5.807578e+04,5.610827e+04

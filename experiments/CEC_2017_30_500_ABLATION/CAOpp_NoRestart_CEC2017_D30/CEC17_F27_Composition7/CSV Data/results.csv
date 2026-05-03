@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+CEC17_F27_Composition7,CAOpp_NoRestart,3.275903e+03,3.384108e+01,3.217695e+03,3.370864e+03,3.272950e+03

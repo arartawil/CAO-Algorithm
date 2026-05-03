@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+Speed_Reducer,jSO,2.994471e+03,3.215549e-13,2.994471e+03,2.994471e+03,2.994471e+03

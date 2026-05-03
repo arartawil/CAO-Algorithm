@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+F11 Composition 3 (5 funcs),jSO,3.789793e+03,2.015320e+02,3.297251e+03,4.004689e+03,3.851339e+03

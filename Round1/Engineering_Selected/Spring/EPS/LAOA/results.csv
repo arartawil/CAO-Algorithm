@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+Spring,LAOA,2.956128e-03,9.108037e-04,2.500000e-03,6.994950e-03,2.500000e-03

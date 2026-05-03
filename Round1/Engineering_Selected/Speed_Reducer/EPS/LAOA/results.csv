@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+Speed_Reducer,LAOA,3.028206e+03,1.017144e+02,2.718304e+03,3.195878e+03,3.048761e+03

@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+F8 Hybrid 3 (5 funcs),GOA,2.230564e+03,1.762397e+00,2.227922e+03,2.235185e+03,2.230243e+03

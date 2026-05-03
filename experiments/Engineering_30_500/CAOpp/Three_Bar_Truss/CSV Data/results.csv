@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+Three_Bar_Truss,CAOpp,2.638966e+02,2.058753e-03,2.638958e+02,2.639069e+02,2.638960e+02

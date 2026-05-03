@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+F9 Composition 1 (5 funcs),CCOA,2.482402e+03,1.153945e+01,2.458947e+03,2.501395e+03,2.486369e+03

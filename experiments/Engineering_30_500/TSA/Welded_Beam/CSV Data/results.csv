@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+Welded_Beam,TSA,1.862683e+00,2.563469e-03,1.861644e+00,1.874408e+00,1.861698e+00

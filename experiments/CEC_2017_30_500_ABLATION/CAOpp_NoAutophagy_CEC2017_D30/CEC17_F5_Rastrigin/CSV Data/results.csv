@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+CEC17_F5_Rastrigin,CAOpp_NoAutophagy,6.267660e+02,2.976773e+01,5.839905e+02,6.995612e+02,6.191478e+02

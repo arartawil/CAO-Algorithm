@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+F1 Shifted and Rotated Zakharov,SCA,3.018886e+02,4.834951e-01,3.013630e+02,3.035120e+02,3.017520e+02

@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+F12 Composition 4 (6 funcs),GWO,3.132018e+03,2.562577e+00,3.127338e+03,3.138552e+03,3.132130e+03

@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+Speed_Reducer,GA,2.831705e+03,1.180170e+02,2.604903e+03,2.994545e+03,2.808879e+03

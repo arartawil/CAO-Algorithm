@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+CEC17_F13_Hybrid3,DE,8.064217e+07,4.288228e+07,2.789760e+07,2.024399e+08,6.275074e+07

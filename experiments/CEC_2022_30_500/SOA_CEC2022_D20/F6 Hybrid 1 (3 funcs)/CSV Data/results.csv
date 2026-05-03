@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+F6 Hybrid 1 (3 funcs),SOA,8.762392e+07,4.907015e+07,9.923633e+06,2.257783e+08,7.531055e+07

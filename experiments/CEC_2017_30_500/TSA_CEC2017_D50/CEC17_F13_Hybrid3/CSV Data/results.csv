@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+CEC17_F13_Hybrid3,TSA,4.117708e+04,1.096071e+04,2.637271e+04,6.920132e+04,3.817730e+04

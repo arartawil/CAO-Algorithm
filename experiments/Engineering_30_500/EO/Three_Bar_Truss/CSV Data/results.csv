@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+Three_Bar_Truss,EO,2.638964e+02,7.991821e-04,2.638958e+02,2.638994e+02,2.638960e+02

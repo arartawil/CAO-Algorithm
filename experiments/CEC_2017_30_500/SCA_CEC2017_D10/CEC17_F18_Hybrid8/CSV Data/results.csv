@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+CEC17_F18_Hybrid8,SCA,1.819377e+05,1.388727e+05,2.441348e+04,7.647617e+05,1.806946e+05

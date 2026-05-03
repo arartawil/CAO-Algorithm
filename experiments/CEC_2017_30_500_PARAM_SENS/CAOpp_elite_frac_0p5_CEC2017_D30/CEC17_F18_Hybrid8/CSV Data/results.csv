@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+CEC17_F18_Hybrid8,CAOpp_elite_frac_0p5,1.621450e+05,1.332608e+05,4.566121e+04,4.925291e+05,1.001564e+05

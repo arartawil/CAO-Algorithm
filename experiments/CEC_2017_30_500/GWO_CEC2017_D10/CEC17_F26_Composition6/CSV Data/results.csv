@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+CEC17_F26_Composition6,GWO,2.896209e+03,2.706840e+01,2.868652e+03,2.926413e+03,2.896313e+03

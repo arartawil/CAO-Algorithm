@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+CEC17_F21_Composition1,CAOpp_worst_frac_0p1,3.565042e+03,2.373033e+03,2.450158e+03,8.871258e+03,2.510697e+03

@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+CEC17_F16_Hybrid6,FGO,3.106808e+03,2.712572e+03,1.609881e+03,1.658941e+04,2.270106e+03

@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+F7 Hybrid 2 (6 funcs),HHO,2.165437e+03,8.159615e+01,2.077557e+03,2.372372e+03,2.134431e+03

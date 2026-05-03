@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+CEC17_F8_NonContRastrigin,GWO,8.926380e+02,5.435762e+01,8.230000e+02,1.024000e+03,8.757787e+02

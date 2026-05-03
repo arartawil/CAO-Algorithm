@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+F11 Composition 3 (5 funcs),FGO,3.706482e+03,2.451201e+02,3.295984e+03,3.978100e+03,3.829182e+03

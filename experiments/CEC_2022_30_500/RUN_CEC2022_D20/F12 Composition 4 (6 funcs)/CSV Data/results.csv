@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+F12 Composition 4 (6 funcs),RUN,3.124380e+03,8.039164e-01,3.123214e+03,3.125840e+03,3.124185e+03

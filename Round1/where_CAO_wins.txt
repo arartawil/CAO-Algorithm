@@ -1,0 +1,386 @@
+
+========================================================================
+CEC_2017_D10
+========================================================================
+
+  Win/tie/lose record (significant Wilcoxon, p<0.05):
+    Competitor CAO wins   ties  CAO loses
+    LAOA             28      1          0
+    RUN              27      2          0
+    HHO              26      3          0
+    SCA              26      2          1
+    WOA              25      3          1
+    GWO              24      4          1
+    OOA              24      4          1
+    PSO              20      8          1
+    FGO              18      8          3
+    DE               10      9         10
+    EO                7      8         14
+    GA                7      7         15
+    TSA               3      6         20
+    LSHADE            0      1         28
+    jSO               0      1         28
+
+  vs jSO:
+    CAO BEATS on 0 function(s):
+    CAO LOSES on 28 function(s):
+      - CEC17_F10_Schwefel
+      - CEC17_F11_Hybrid1
+      - CEC17_F12_Hybrid2
+      - CEC17_F13_Hybrid3
+      - CEC17_F14_Hybrid4
+      - CEC17_F15_Hybrid5
+      - CEC17_F16_Hybrid6
+      - CEC17_F17_Hybrid7
+      - CEC17_F18_Hybrid8
+      - CEC17_F19_Hybrid9
+      - CEC17_F1_BentCigar
+      - CEC17_F20_Hybrid10
+      - CEC17_F21_Composition1
+      - CEC17_F23_Composition3
+      - CEC17_F24_Composition4
+      - CEC17_F25_Composition5
+      - CEC17_F26_Composition6
+      - CEC17_F27_Composition7
+      - CEC17_F28_Composition8
+      - CEC17_F29_Composition9
+      - CEC17_F30_Composition10
+      - CEC17_F3_Zakharov
+      - CEC17_F4_Rosenbrock
+      - CEC17_F5_Rastrigin
+      - CEC17_F6_ExpandedScaffer
+      - CEC17_F7_LunacekBiRastrigin
+      - CEC17_F8_NonContRastrigin
+      - CEC17_F9_Levy
+
+  vs LSHADE:
+    CAO BEATS on 0 function(s):
+    CAO LOSES on 28 function(s):
+      - CEC17_F10_Schwefel
+      - CEC17_F11_Hybrid1
+      - CEC17_F12_Hybrid2
+      - CEC17_F13_Hybrid3
+      - CEC17_F14_Hybrid4
+      - CEC17_F15_Hybrid5
+      - CEC17_F16_Hybrid6
+      - CEC17_F17_Hybrid7
+      - CEC17_F18_Hybrid8
+      - CEC17_F19_Hybrid9
+      - CEC17_F1_BentCigar
+      - CEC17_F20_Hybrid10
+      - CEC17_F21_Composition1
+      - CEC17_F23_Composition3
+      - CEC17_F24_Composition4
+      - CEC17_F25_Composition5
+      - CEC17_F26_Composition6
+      - CEC17_F27_Composition7
+      - CEC17_F28_Composition8
+      - CEC17_F29_Composition9
+      - CEC17_F30_Composition10
+      - CEC17_F3_Zakharov
+      - CEC17_F4_Rosenbrock
+      - CEC17_F5_Rastrigin
+      - CEC17_F6_ExpandedScaffer
+      - CEC17_F7_LunacekBiRastrigin
+      - CEC17_F8_NonContRastrigin
+      - CEC17_F9_Levy
+
+========================================================================
+CEC_2017_D30
+========================================================================
+
+  Win/tie/lose record (significant Wilcoxon, p<0.05):
+    Competitor CAO wins   ties  CAO loses
+    SCA              29      0          0
+    RUN              28      1          0
+    WOA              28      1          0
+    LAOA             27      1          1
+    PSO              27      1          1
+    GWO              26      1          2
+    HHO              26      3          0
+    OOA              24      3          2
+    DE               21      2          6
+    FGO              20      6          3
+    EO               16      7          6
+    GA               16      6          7
+    TSA              12      5         12
+    LSHADE            0      3         26
+    jSO               0      4         25
+
+  vs jSO:
+    CAO BEATS on 0 function(s):
+    CAO LOSES on 25 function(s):
+      - CEC17_F10_Schwefel
+      - CEC17_F11_Hybrid1
+      - CEC17_F12_Hybrid2
+      - CEC17_F13_Hybrid3
+      - CEC17_F14_Hybrid4
+      - CEC17_F15_Hybrid5
+      - CEC17_F16_Hybrid6
+      - CEC17_F17_Hybrid7
+      - CEC17_F18_Hybrid8
+      - CEC17_F19_Hybrid9
+      - CEC17_F1_BentCigar
+      - CEC17_F20_Hybrid10
+      - CEC17_F21_Composition1
+      - CEC17_F22_Composition2
+      - CEC17_F23_Composition3
+      - CEC17_F24_Composition4
+      - CEC17_F26_Composition6
+      - CEC17_F29_Composition9
+      - CEC17_F30_Composition10
+      - CEC17_F3_Zakharov
+      - CEC17_F4_Rosenbrock
+      - CEC17_F6_ExpandedScaffer
+      - CEC17_F7_LunacekBiRastrigin
+      - CEC17_F8_NonContRastrigin
+      - CEC17_F9_Levy
+
+  vs LSHADE:
+    CAO BEATS on 0 function(s):
+    CAO LOSES on 26 function(s):
+      - CEC17_F10_Schwefel
+      - CEC17_F11_Hybrid1
+      - CEC17_F12_Hybrid2
+      - CEC17_F13_Hybrid3
+      - CEC17_F14_Hybrid4
+      - CEC17_F15_Hybrid5
+      - CEC17_F16_Hybrid6
+      - CEC17_F17_Hybrid7
+      - CEC17_F18_Hybrid8
+      - CEC17_F19_Hybrid9
+      - CEC17_F1_BentCigar
+      - CEC17_F20_Hybrid10
+      - CEC17_F21_Composition1
+      - CEC17_F22_Composition2
+      - CEC17_F23_Composition3
+      - CEC17_F24_Composition4
+      - CEC17_F26_Composition6
+      - CEC17_F29_Composition9
+      - CEC17_F30_Composition10
+      - CEC17_F3_Zakharov
+      - CEC17_F4_Rosenbrock
+      - CEC17_F5_Rastrigin
+      - CEC17_F6_ExpandedScaffer
+      - CEC17_F7_LunacekBiRastrigin
+      - CEC17_F8_NonContRastrigin
+      - CEC17_F9_Levy
+
+========================================================================
+CEC_2017_D50
+========================================================================
+
+  Win/tie/lose record (significant Wilcoxon, p<0.05):
+    Competitor CAO wins   ties  CAO loses
+    PSO              28      1          0
+    RUN              28      1          0
+    SCA              28      0          1
+    WOA              28      0          1
+    HHO              27      0          2
+    LAOA             26      1          2
+    GWO              24      2          3
+    OOA              24      1          4
+    DE               22      5          2
+    EO               21      5          3
+    GA               20      6          3
+    FGO              18      5          6
+    TSA              15      2         12
+    jSO              11      0         18
+    LSHADE            4      1         24
+
+  vs jSO:
+    CAO BEATS on 11 function(s):
+      + CEC17_F1_BentCigar
+      + CEC17_F21_Composition1
+      + CEC17_F23_Composition3
+      + CEC17_F24_Composition4
+      + CEC17_F25_Composition5
+      + CEC17_F28_Composition8
+      + CEC17_F30_Composition10
+      + CEC17_F4_Rosenbrock
+      + CEC17_F5_Rastrigin
+      + CEC17_F7_LunacekBiRastrigin
+      + CEC17_F8_NonContRastrigin
+    CAO LOSES on 18 function(s):
+      - CEC17_F10_Schwefel
+      - CEC17_F11_Hybrid1
+      - CEC17_F12_Hybrid2
+      - CEC17_F13_Hybrid3
+      - CEC17_F14_Hybrid4
+      - CEC17_F15_Hybrid5
+      - CEC17_F16_Hybrid6
+      - CEC17_F17_Hybrid7
+      - CEC17_F18_Hybrid8
+      - CEC17_F19_Hybrid9
+      - CEC17_F20_Hybrid10
+      - CEC17_F22_Composition2
+      - CEC17_F26_Composition6
+      - CEC17_F27_Composition7
+      - CEC17_F29_Composition9
+      - CEC17_F3_Zakharov
+      - CEC17_F6_ExpandedScaffer
+      - CEC17_F9_Levy
+
+  vs LSHADE:
+    CAO BEATS on 4 function(s):
+      + CEC17_F1_BentCigar
+      + CEC17_F28_Composition8
+      + CEC17_F30_Composition10
+      + CEC17_F4_Rosenbrock
+    CAO LOSES on 24 function(s):
+      - CEC17_F10_Schwefel
+      - CEC17_F11_Hybrid1
+      - CEC17_F12_Hybrid2
+      - CEC17_F13_Hybrid3
+      - CEC17_F14_Hybrid4
+      - CEC17_F15_Hybrid5
+      - CEC17_F16_Hybrid6
+      - CEC17_F17_Hybrid7
+      - CEC17_F18_Hybrid8
+      - CEC17_F19_Hybrid9
+      - CEC17_F20_Hybrid10
+      - CEC17_F21_Composition1
+      - CEC17_F22_Composition2
+      - CEC17_F23_Composition3
+      - CEC17_F24_Composition4
+      - CEC17_F26_Composition6
+      - CEC17_F27_Composition7
+      - CEC17_F29_Composition9
+      - CEC17_F3_Zakharov
+      - CEC17_F5_Rastrigin
+      - CEC17_F6_ExpandedScaffer
+      - CEC17_F7_LunacekBiRastrigin
+      - CEC17_F8_NonContRastrigin
+      - CEC17_F9_Levy
+
+========================================================================
+CEC_2022_D20
+========================================================================
+
+  Win/tie/lose record (significant Wilcoxon, p<0.05):
+    Competitor CAO wins   ties  CAO loses
+    LAOA             12      0          0
+    SCA              11      1          0
+    HHO              10      2          0
+    PSO              10      2          0
+    RUN              10      0          2
+    GWO               7      3          2
+    WOA               7      3          2
+    DE                6      2          4
+    EO                6      3          3
+    TSA               5      2          5
+    GA                4      7          0
+    OOA               4      3          5
+    FGO               2      3          7
+    LSHADE            0      3          9
+    jSO               0      3          9
+
+  vs jSO:
+    CAO BEATS on 0 function(s):
+    CAO LOSES on 9 function(s):
+      - F1 Shifted and Rotated Zakharov
+      - F10 Composition 2 (4 funcs)
+      - F11 Composition 3 (5 funcs)
+      - F12 Composition 4 (6 funcs)
+      - F4 Shifted and Rotated Non-Continuous Rastrigin
+      - F5 Shifted and Rotated Levy
+      - F6 Hybrid 1 (3 funcs)
+      - F7 Hybrid 2 (6 funcs)
+      - F8 Hybrid 3 (5 funcs)
+
+  vs LSHADE:
+    CAO BEATS on 0 function(s):
+    CAO LOSES on 9 function(s):
+      - F1 Shifted and Rotated Zakharov
+      - F10 Composition 2 (4 funcs)
+      - F11 Composition 3 (5 funcs)
+      - F12 Composition 4 (6 funcs)
+      - F4 Shifted and Rotated Non-Continuous Rastrigin
+      - F5 Shifted and Rotated Levy
+      - F6 Hybrid 1 (3 funcs)
+      - F7 Hybrid 2 (6 funcs)
+      - F8 Hybrid 3 (5 funcs)
+
+========================================================================
+Engineering_Penalty
+========================================================================
+
+  Win/tie/lose record (significant Wilcoxon, p<0.05):
+    Competitor CAO wins   ties  CAO loses
+    LAOA              5      0          1
+    SCA               5      1          0
+    GA                4      2          0
+    WOA               4      1          1
+    GWO               3      1          2
+    HHO               3      3          0
+    OOA               3      2          1
+    RUN               3      1          2
+    EO                2      3          1
+    FGO               2      3          1
+    PSO               2      2          2
+    DE                1      0          5
+    LSHADE            1      0          5
+    TSA               1      3          2
+    jSO               1      0          5
+
+  vs jSO:
+    CAO BEATS on 1 function(s):
+      + Speed_Reducer
+    CAO LOSES on 5 function(s):
+      - Cantilever_Beam
+      - Pressure_Vessel
+      - Spring
+      - Three_Bar_Truss
+      - Welded_Beam
+
+  vs LSHADE:
+    CAO BEATS on 1 function(s):
+      + Speed_Reducer
+    CAO LOSES on 5 function(s):
+      - Cantilever_Beam
+      - Pressure_Vessel
+      - Spring
+      - Three_Bar_Truss
+      - Welded_Beam
+
+========================================================================
+Engineering_EPS
+========================================================================
+
+  Win/tie/lose record (significant Wilcoxon, p<0.05):
+    Competitor CAO wins   ties  CAO loses
+    EO                3      1          2
+    FGO               3      1          2
+    GA                3      3          0
+    GWO               3      2          1
+    HHO               3      2          1
+    LAOA              3      2          1
+    OOA               3      2          1
+    PSO               3      1          2
+    RUN               3      3          0
+    SCA               3      2          1
+    WOA               3      2          1
+    DE                2      0          4
+    LSHADE            2      0          4
+    TSA               2      2          2
+    jSO               2      0          4
+
+  vs jSO:
+    CAO BEATS on 2 function(s):
+      + Speed_Reducer
+      + Spring
+    CAO LOSES on 4 function(s):
+      - Cantilever_Beam
+      - Pressure_Vessel
+      - Three_Bar_Truss
+      - Welded_Beam
+
+  vs LSHADE:
+    CAO BEATS on 2 function(s):
+      + Speed_Reducer
+      + Spring
+    CAO LOSES on 4 function(s):
+      - Cantilever_Beam
+      - Pressure_Vessel
+      - Three_Bar_Truss
+      - Welded_Beam

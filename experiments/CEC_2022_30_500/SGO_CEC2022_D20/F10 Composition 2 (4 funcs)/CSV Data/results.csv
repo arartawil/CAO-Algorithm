@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+F10 Composition 2 (4 funcs),SGO,2.714599e+03,4.755596e+00,2.707477e+03,2.724099e+03,2.713343e+03

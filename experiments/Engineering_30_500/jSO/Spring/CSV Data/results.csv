@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+Spring,jSO,1.268316e-02,4.437949e-05,1.266523e-02,1.283298e-02,1.266550e-02

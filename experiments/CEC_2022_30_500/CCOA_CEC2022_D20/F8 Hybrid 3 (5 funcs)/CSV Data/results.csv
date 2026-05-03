@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+F8 Hybrid 3 (5 funcs),CCOA,2.237072e+03,4.677779e+00,2.230561e+03,2.244142e+03,2.236690e+03

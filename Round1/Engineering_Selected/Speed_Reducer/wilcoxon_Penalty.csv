@@ -1,0 +1,16 @@
+Problem,Method,Competitor,p_value,Result
+Speed_Reducer,Penalty,GA,5.316743e-10,+
+Speed_Reducer,Penalty,DE,5.316743e-10,+
+Speed_Reducer,Penalty,WOA,4.005533e-10,+
+Speed_Reducer,Penalty,GWO,5.316743e-10,+
+Speed_Reducer,Penalty,HHO,3.509758e-11,+
+Speed_Reducer,Penalty,EO,2.487874e-10,+
+Speed_Reducer,Penalty,SCA,2.871949e-11,+
+Speed_Reducer,Penalty,PSO,5.228316e-11,+
+Speed_Reducer,Penalty,TSA,5.316743e-10,+
+Speed_Reducer,Penalty,RUN,2.871949e-11,+
+Speed_Reducer,Penalty,jSO,5.316743e-10,+
+Speed_Reducer,Penalty,LSHADE,5.316743e-10,+
+Speed_Reducer,Penalty,LAOA,2.871949e-11,+
+Speed_Reducer,Penalty,FGO,5.316743e-10,+
+Speed_Reducer,Penalty,OOA,5.316743e-10,+

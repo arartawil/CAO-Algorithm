@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+CEC17_F30_Composition10,LAOA,7.991140e+09,1.995780e+08,7.453110e+09,8.298920e+09,8.043010e+09

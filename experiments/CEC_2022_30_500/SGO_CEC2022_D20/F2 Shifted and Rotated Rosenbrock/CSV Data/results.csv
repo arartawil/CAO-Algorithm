@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+F2 Shifted and Rotated Rosenbrock,SGO,5.788154e+02,7.492210e+01,4.689107e+02,8.031822e+02,5.847548e+02

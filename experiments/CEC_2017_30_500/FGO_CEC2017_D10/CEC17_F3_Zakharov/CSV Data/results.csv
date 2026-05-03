@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+CEC17_F3_Zakharov,FGO,3.000476e+02,2.434730e-02,3.000097e+02,3.001040e+02,3.000411e+02

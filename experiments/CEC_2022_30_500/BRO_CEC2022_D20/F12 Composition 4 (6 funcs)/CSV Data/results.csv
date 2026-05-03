@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+F12 Composition 4 (6 funcs),BRO,3.235821e+03,2.283457e+01,3.199066e+03,3.299007e+03,3.230376e+03

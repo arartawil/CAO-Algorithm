@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+F11 Composition 3 (5 funcs),RIME,5.521059e+03,2.124703e+03,3.838753e+03,1.512564e+04,4.839058e+03

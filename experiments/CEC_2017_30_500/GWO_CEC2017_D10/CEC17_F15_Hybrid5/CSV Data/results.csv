@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+CEC17_F15_Hybrid5,GWO,1.896287e+04,8.436634e+03,6.719690e+03,4.982917e+04,1.670834e+04

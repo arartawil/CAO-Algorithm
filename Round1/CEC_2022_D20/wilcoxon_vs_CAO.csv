@@ -1,0 +1,181 @@
+Function,Competitor,p_value,Result
+F1 Shifted and Rotated Zakharov,GA,6.795346e-06,+
+F1 Shifted and Rotated Zakharov,DE,2.871949e-11,+
+F1 Shifted and Rotated Zakharov,WOA,2.871949e-11,+
+F1 Shifted and Rotated Zakharov,GWO,2.871949e-11,+
+F1 Shifted and Rotated Zakharov,HHO,2.871949e-11,+
+F1 Shifted and Rotated Zakharov,EO,2.871949e-11,+
+F1 Shifted and Rotated Zakharov,SCA,2.871949e-11,+
+F1 Shifted and Rotated Zakharov,PSO,2.871949e-11,+
+F1 Shifted and Rotated Zakharov,TSA,2.871949e-11,+
+F1 Shifted and Rotated Zakharov,RUN,2.871949e-11,+
+F1 Shifted and Rotated Zakharov,jSO,2.065312e-04,-
+F1 Shifted and Rotated Zakharov,LSHADE,2.108995e-02,-
+F1 Shifted and Rotated Zakharov,LAOA,2.871949e-11,+
+F1 Shifted and Rotated Zakharov,FGO,2.871949e-11,+
+F1 Shifted and Rotated Zakharov,OOA,2.871949e-11,+
+F10 Composition 2 (4 funcs),GA,5.222247e-02,=
+F10 Composition 2 (4 funcs),DE,1.943301e-09,-
+F10 Composition 2 (4 funcs),WOA,1.947931e-04,-
+F10 Composition 2 (4 funcs),GWO,6.467246e-01,=
+F10 Composition 2 (4 funcs),HHO,3.312882e-10,+
+F10 Composition 2 (4 funcs),EO,3.509758e-11,-
+F10 Composition 2 (4 funcs),SCA,6.373466e-04,+
+F10 Composition 2 (4 funcs),PSO,2.300931e-01,=
+F10 Composition 2 (4 funcs),TSA,2.871949e-11,-
+F10 Composition 2 (4 funcs),RUN,3.878714e-11,-
+F10 Composition 2 (4 funcs),jSO,8.700567e-08,-
+F10 Composition 2 (4 funcs),LSHADE,5.228316e-11,-
+F10 Composition 2 (4 funcs),LAOA,2.871949e-11,+
+F10 Composition 2 (4 funcs),FGO,6.812005e-09,-
+F10 Composition 2 (4 funcs),OOA,5.388955e-07,-
+F11 Composition 3 (5 funcs),GA,4.835221e-01,=
+F11 Composition 3 (5 funcs),DE,5.121117e-04,-
+F11 Composition 3 (5 funcs),WOA,3.385305e-07,+
+F11 Composition 3 (5 funcs),GWO,8.933385e-05,+
+F11 Composition 3 (5 funcs),HHO,3.802088e-08,+
+F11 Composition 3 (5 funcs),EO,3.516370e-01,=
+F11 Composition 3 (5 funcs),SCA,2.871949e-11,+
+F11 Composition 3 (5 funcs),PSO,7.786439e-07,+
+F11 Composition 3 (5 funcs),TSA,1.285782e-04,-
+F11 Composition 3 (5 funcs),RUN,3.878714e-11,+
+F11 Composition 3 (5 funcs),jSO,1.811498e-03,-
+F11 Composition 3 (5 funcs),LSHADE,4.216478e-05,-
+F11 Composition 3 (5 funcs),LAOA,2.871949e-11,+
+F11 Composition 3 (5 funcs),FGO,2.458569e-04,-
+F11 Composition 3 (5 funcs),OOA,6.263888e-08,+
+F12 Composition 4 (6 funcs),GA,2.129119e-01,=
+F12 Composition 4 (6 funcs),DE,1.773928e-09,-
+F12 Composition 4 (6 funcs),WOA,5.657027e-06,-
+F12 Composition 4 (6 funcs),GWO,3.007110e-01,=
+F12 Composition 4 (6 funcs),HHO,5.840569e-10,+
+F12 Composition 4 (6 funcs),EO,3.659980e-07,-
+F12 Composition 4 (6 funcs),SCA,4.420179e-01,=
+F12 Composition 4 (6 funcs),PSO,2.845095e-02,+
+F12 Composition 4 (6 funcs),TSA,2.871949e-11,-
+F12 Composition 4 (6 funcs),RUN,1.265796e-10,-
+F12 Composition 4 (6 funcs),jSO,1.930326e-06,-
+F12 Composition 4 (6 funcs),LSHADE,1.265796e-10,-
+F12 Composition 4 (6 funcs),LAOA,3.175217e-11,+
+F12 Composition 4 (6 funcs),FGO,2.402528e-06,-
+F12 Composition 4 (6 funcs),OOA,2.402528e-06,-
+F2 Shifted and Rotated Rosenbrock,GA,8.581207e-04,+
+F2 Shifted and Rotated Rosenbrock,DE,4.788502e-05,+
+F2 Shifted and Rotated Rosenbrock,WOA,4.402995e-10,+
+F2 Shifted and Rotated Rosenbrock,GWO,2.871949e-11,+
+F2 Shifted and Rotated Rosenbrock,HHO,8.121073e-09,+
+F2 Shifted and Rotated Rosenbrock,EO,9.898542e-07,+
+F2 Shifted and Rotated Rosenbrock,SCA,2.871949e-11,+
+F2 Shifted and Rotated Rosenbrock,PSO,2.871949e-11,+
+F2 Shifted and Rotated Rosenbrock,TSA,1.241513e-01,=
+F2 Shifted and Rotated Rosenbrock,RUN,2.871949e-11,+
+F2 Shifted and Rotated Rosenbrock,jSO,1.833212e-01,=
+F2 Shifted and Rotated Rosenbrock,LSHADE,9.775106e-02,=
+F2 Shifted and Rotated Rosenbrock,LAOA,2.871949e-11,+
+F2 Shifted and Rotated Rosenbrock,FGO,4.757860e-02,+
+F2 Shifted and Rotated Rosenbrock,OOA,2.758655e-04,+
+F3 Shifted and Rotated Schaffer's F7,GA,2.408555e-02,+
+F3 Shifted and Rotated Schaffer's F7,DE,2.871949e-11,+
+F3 Shifted and Rotated Schaffer's F7,WOA,2.233988e-06,+
+F3 Shifted and Rotated Schaffer's F7,GWO,4.780660e-09,+
+F3 Shifted and Rotated Schaffer's F7,HHO,4.579753e-06,+
+F3 Shifted and Rotated Schaffer's F7,EO,2.894412e-07,+
+F3 Shifted and Rotated Schaffer's F7,SCA,2.871949e-11,+
+F3 Shifted and Rotated Schaffer's F7,PSO,2.894412e-07,+
+F3 Shifted and Rotated Schaffer's F7,TSA,2.871949e-11,+
+F3 Shifted and Rotated Schaffer's F7,RUN,5.772986e-11,+
+F3 Shifted and Rotated Schaffer's F7,jSO,2.310967e-01,=
+F3 Shifted and Rotated Schaffer's F7,LSHADE,9.764109e-01,=
+F3 Shifted and Rotated Schaffer's F7,LAOA,2.871949e-11,+
+F3 Shifted and Rotated Schaffer's F7,FGO,9.058494e-01,=
+F3 Shifted and Rotated Schaffer's F7,OOA,1.070703e-01,=
+F4 Shifted and Rotated Non-Continuous Rastrigin,GA,2.827455e-01,=
+F4 Shifted and Rotated Non-Continuous Rastrigin,DE,7.787840e-01,=
+F4 Shifted and Rotated Non-Continuous Rastrigin,WOA,9.882042e-01,=
+F4 Shifted and Rotated Non-Continuous Rastrigin,GWO,1.731726e-04,-
+F4 Shifted and Rotated Non-Continuous Rastrigin,HHO,6.459465e-02,=
+F4 Shifted and Rotated Non-Continuous Rastrigin,EO,1.949441e-02,-
+F4 Shifted and Rotated Non-Continuous Rastrigin,SCA,3.700613e-06,+
+F4 Shifted and Rotated Non-Continuous Rastrigin,PSO,1.691465e-01,=
+F4 Shifted and Rotated Non-Continuous Rastrigin,TSA,3.700613e-06,-
+F4 Shifted and Rotated Non-Continuous Rastrigin,RUN,3.419010e-03,+
+F4 Shifted and Rotated Non-Continuous Rastrigin,jSO,2.871949e-11,-
+F4 Shifted and Rotated Non-Continuous Rastrigin,LSHADE,2.871949e-11,-
+F4 Shifted and Rotated Non-Continuous Rastrigin,LAOA,7.315973e-07,+
+F4 Shifted and Rotated Non-Continuous Rastrigin,FGO,2.487874e-10,-
+F4 Shifted and Rotated Non-Continuous Rastrigin,OOA,1.369019e-08,-
+F5 Shifted and Rotated Levy,GA,7.340776e-02,=
+F5 Shifted and Rotated Levy,DE,1.024109e-07,-
+F5 Shifted and Rotated Levy,WOA,8.106111e-02,=
+F5 Shifted and Rotated Levy,GWO,2.822334e-03,-
+F5 Shifted and Rotated Levy,HHO,4.420179e-01,=
+F5 Shifted and Rotated Levy,EO,3.671366e-01,=
+F5 Shifted and Rotated Levy,SCA,6.236874e-09,+
+F5 Shifted and Rotated Levy,PSO,5.224846e-09,+
+F5 Shifted and Rotated Levy,TSA,2.714118e-08,-
+F5 Shifted and Rotated Levy,RUN,5.273483e-06,+
+F5 Shifted and Rotated Levy,jSO,7.732630e-10,-
+F5 Shifted and Rotated Levy,LSHADE,1.693135e-10,-
+F5 Shifted and Rotated Levy,LAOA,2.871949e-11,+
+F5 Shifted and Rotated Levy,FGO,1.099300e-02,-
+F5 Shifted and Rotated Levy,OOA,4.968934e-03,-
+F6 Hybrid 1 (3 funcs),GA,1.747044e-01,=
+F6 Hybrid 1 (3 funcs),DE,2.871949e-11,+
+F6 Hybrid 1 (3 funcs),WOA,1.278098e-01,=
+F6 Hybrid 1 (3 funcs),GWO,2.871949e-11,+
+F6 Hybrid 1 (3 funcs),HHO,1.943301e-09,+
+F6 Hybrid 1 (3 funcs),EO,1.904532e-03,+
+F6 Hybrid 1 (3 funcs),SCA,2.871949e-11,+
+F6 Hybrid 1 (3 funcs),PSO,1.229115e-09,+
+F6 Hybrid 1 (3 funcs),TSA,2.871949e-11,+
+F6 Hybrid 1 (3 funcs),RUN,2.871949e-11,+
+F6 Hybrid 1 (3 funcs),jSO,7.732630e-10,-
+F6 Hybrid 1 (3 funcs),LSHADE,5.316743e-10,-
+F6 Hybrid 1 (3 funcs),LAOA,2.871949e-11,+
+F6 Hybrid 1 (3 funcs),FGO,3.207040e-06,-
+F6 Hybrid 1 (3 funcs),OOA,2.792740e-09,-
+F7 Hybrid 2 (6 funcs),GA,,N/A
+F7 Hybrid 2 (6 funcs),DE,5.818810e-07,+
+F7 Hybrid 2 (6 funcs),WOA,3.130582e-07,+
+F7 Hybrid 2 (6 funcs),GWO,1.067006e-06,+
+F7 Hybrid 2 (6 funcs),HHO,5.308099e-08,+
+F7 Hybrid 2 (6 funcs),EO,4.246622e-01,=
+F7 Hybrid 2 (6 funcs),SCA,3.878714e-11,+
+F7 Hybrid 2 (6 funcs),PSO,7.416103e-04,+
+F7 Hybrid 2 (6 funcs),TSA,3.999807e-09,+
+F7 Hybrid 2 (6 funcs),RUN,3.056128e-09,+
+F7 Hybrid 2 (6 funcs),jSO,7.438587e-09,-
+F7 Hybrid 2 (6 funcs),LSHADE,3.056128e-09,-
+F7 Hybrid 2 (6 funcs),LAOA,2.871949e-11,+
+F7 Hybrid 2 (6 funcs),FGO,2.975695e-02,-
+F7 Hybrid 2 (6 funcs),OOA,4.846056e-04,+
+F8 Hybrid 3 (5 funcs),GA,4.281951e-02,+
+F8 Hybrid 3 (5 funcs),DE,3.312882e-10,+
+F8 Hybrid 3 (5 funcs),WOA,1.128439e-05,+
+F8 Hybrid 3 (5 funcs),GWO,4.373305e-09,+
+F8 Hybrid 3 (5 funcs),HHO,2.063428e-05,+
+F8 Hybrid 3 (5 funcs),EO,1.143650e-03,+
+F8 Hybrid 3 (5 funcs),SCA,2.871949e-11,+
+F8 Hybrid 3 (5 funcs),PSO,4.677735e-03,+
+F8 Hybrid 3 (5 funcs),TSA,2.871949e-11,+
+F8 Hybrid 3 (5 funcs),RUN,2.871949e-11,+
+F8 Hybrid 3 (5 funcs),jSO,1.637839e-03,-
+F8 Hybrid 3 (5 funcs),LSHADE,2.921260e-04,-
+F8 Hybrid 3 (5 funcs),LAOA,2.871949e-11,+
+F8 Hybrid 3 (5 funcs),FGO,5.249522e-01,=
+F8 Hybrid 3 (5 funcs),OOA,2.369066e-01,=
+F9 Composition 1 (5 funcs),GA,5.334165e-01,=
+F9 Composition 1 (5 funcs),DE,5.649587e-02,=
+F9 Composition 1 (5 funcs),WOA,3.205359e-02,+
+F9 Composition 1 (5 funcs),GWO,7.604148e-02,=
+F9 Composition 1 (5 funcs),HHO,7.906011e-04,+
+F9 Composition 1 (5 funcs),EO,7.493692e-04,+
+F9 Composition 1 (5 funcs),SCA,1.299948e-02,+
+F9 Composition 1 (5 funcs),PSO,1.654778e-06,+
+F9 Composition 1 (5 funcs),TSA,2.310967e-01,=
+F9 Composition 1 (5 funcs),RUN,3.107639e-03,+
+F9 Composition 1 (5 funcs),jSO,6.256306e-01,=
+F9 Composition 1 (5 funcs),LSHADE,3.671366e-01,=
+F9 Composition 1 (5 funcs),LAOA,2.871949e-11,+
+F9 Composition 1 (5 funcs),FGO,7.362843e-02,=
+F9 Composition 1 (5 funcs),OOA,7.604148e-02,=

@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+F1 Shifted and Rotated Zakharov,FGO,3.000007e+02,3.452585e-04,3.000003e+02,3.000018e+02,3.000006e+02

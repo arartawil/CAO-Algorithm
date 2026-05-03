@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+CEC17_F16_Hybrid6,CAOpp,1.778686e+03,2.760867e+02,1.601120e+03,2.487607e+03,1.625447e+03

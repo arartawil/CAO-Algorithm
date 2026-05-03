@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+Spring,DE,3.210957e-03,1.041271e-03,2.500000e-03,6.837234e-03,2.500000e-03

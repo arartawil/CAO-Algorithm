@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+F6 Hybrid 1 (3 funcs),jSO,3.297611e+04,1.332070e+04,1.592482e+04,7.438321e+04,2.725277e+04

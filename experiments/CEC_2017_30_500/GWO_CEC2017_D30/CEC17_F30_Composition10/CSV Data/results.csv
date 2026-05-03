@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+CEC17_F30_Composition10,GWO,6.438908e+07,1.613281e+08,1.203541e+07,9.228284e+08,2.834135e+07

@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+CEC17_F13_Hybrid3,LSHADE,1.525382e+03,3.506377e+02,1.321119e+03,2.755529e+03,1.366707e+03

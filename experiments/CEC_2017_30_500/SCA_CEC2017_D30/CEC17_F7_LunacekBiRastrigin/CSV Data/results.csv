@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+CEC17_F7_LunacekBiRastrigin,SCA,1.394998e+04,2.524115e+03,8.283538e+03,1.846018e+04,1.404962e+04

@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+F4 Shifted and Rotated Non-Continuous Rastrigin,SCA,9.575280e+02,1.758822e+01,9.264031e+02,9.965641e+02,9.574826e+02

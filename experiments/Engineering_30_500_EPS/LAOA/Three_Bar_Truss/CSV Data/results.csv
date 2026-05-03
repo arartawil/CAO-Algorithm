@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+Three_Bar_Truss,LAOA,1.659092e+02,7.734984e+01,1.512712e+00,2.646508e+02,1.761985e+02

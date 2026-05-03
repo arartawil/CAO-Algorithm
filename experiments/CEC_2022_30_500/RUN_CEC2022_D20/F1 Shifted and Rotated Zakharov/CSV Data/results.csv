@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+F1 Shifted and Rotated Zakharov,RUN,3.013276e+02,4.727719e-01,3.006052e+02,3.022438e+02,3.014000e+02

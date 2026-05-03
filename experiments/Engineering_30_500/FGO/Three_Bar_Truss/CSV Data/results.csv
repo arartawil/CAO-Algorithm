@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+Three_Bar_Truss,FGO,2.638964e+02,9.039270e-04,2.638958e+02,2.639006e+02,2.638961e+02

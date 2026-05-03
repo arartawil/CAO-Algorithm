@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+CEC17_F5_Rastrigin,GA,1.719397e+03,1.371390e+02,1.425957e+03,1.977822e+03,1.742800e+03

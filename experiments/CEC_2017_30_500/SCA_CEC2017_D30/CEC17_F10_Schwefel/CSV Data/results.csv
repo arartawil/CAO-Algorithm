@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+CEC17_F10_Schwefel,SCA,2.568849e+03,2.498710e+02,2.160953e+03,3.371433e+03,2.548044e+03

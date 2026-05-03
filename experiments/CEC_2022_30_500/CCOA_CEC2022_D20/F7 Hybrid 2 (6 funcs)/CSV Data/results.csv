@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+F7 Hybrid 2 (6 funcs),CCOA,2.055792e+03,8.276307e+00,2.043515e+03,2.071780e+03,2.055450e+03

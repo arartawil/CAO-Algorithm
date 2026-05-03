@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+F5 Shifted and Rotated Levy,RIME,9.003662e+02,1.198415e-01,9.001021e+02,9.006370e+02,9.003745e+02

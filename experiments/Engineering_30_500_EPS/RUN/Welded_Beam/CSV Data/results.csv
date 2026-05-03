@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+Welded_Beam,RUN,1.246106e+00,7.429336e-01,9.359211e-02,1.972692e+00,1.721150e+00

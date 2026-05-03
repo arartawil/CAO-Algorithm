@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+Three_Bar_Truss,SCA,2.641441e+02,2.330920e-01,2.639316e+02,2.649559e+02,2.640542e+02

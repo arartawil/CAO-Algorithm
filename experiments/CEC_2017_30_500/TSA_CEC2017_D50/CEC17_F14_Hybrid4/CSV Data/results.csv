@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+CEC17_F14_Hybrid4,TSA,1.726257e+03,5.950784e+01,1.639133e+03,1.840314e+03,1.711177e+03

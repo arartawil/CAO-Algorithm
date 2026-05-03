@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+F8 Hybrid 3 (5 funcs),SCA,2.304583e+03,2.824845e+01,2.251508e+03,2.355449e+03,2.311129e+03

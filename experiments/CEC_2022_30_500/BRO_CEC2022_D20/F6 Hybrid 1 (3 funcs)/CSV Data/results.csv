@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+F6 Hybrid 1 (3 funcs),BRO,1.915488e+07,2.051173e+07,6.512837e+05,9.056846e+07,1.119842e+07

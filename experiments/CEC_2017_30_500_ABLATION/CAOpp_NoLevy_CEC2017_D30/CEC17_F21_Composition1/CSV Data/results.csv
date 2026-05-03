@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+CEC17_F21_Composition1,CAOpp_NoLevy,6.017843e+03,1.906606e+03,3.230184e+03,1.059630e+04,5.619373e+03

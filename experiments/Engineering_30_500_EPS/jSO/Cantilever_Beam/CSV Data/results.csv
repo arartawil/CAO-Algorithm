@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+Cantilever_Beam,jSO,1.268611e+00,2.618364e-01,2.503997e-01,1.339956e+00,1.339956e+00

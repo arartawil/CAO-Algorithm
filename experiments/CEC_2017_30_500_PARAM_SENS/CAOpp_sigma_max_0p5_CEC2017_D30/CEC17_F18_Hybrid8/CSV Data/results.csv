@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+CEC17_F18_Hybrid8,CAOpp_sigma_max_0p5,1.553518e+05,1.377063e+05,2.783827e+04,5.702725e+05,9.455491e+04

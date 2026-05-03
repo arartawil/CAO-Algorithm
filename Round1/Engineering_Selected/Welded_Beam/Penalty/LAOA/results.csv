@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+Welded_Beam,LAOA,2.297609e+00,1.692150e-01,1.999149e+00,2.633638e+00,2.266616e+00

@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+F6 Hybrid 1 (3 funcs),LSHADE,3.084840e+04,1.383809e+04,1.058281e+04,5.931406e+04,2.990789e+04

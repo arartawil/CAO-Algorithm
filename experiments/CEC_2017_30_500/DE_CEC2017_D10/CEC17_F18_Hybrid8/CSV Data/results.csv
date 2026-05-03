@@ -1,0 +1,2 @@
+Benchmark,Algorithm,Mean,Std,Best,Worst,Median
+CEC17_F18_Hybrid8,DE,1.803257e+03,4.759453e+00,1.800128e+03,1.820434e+03,1.800697e+03
